@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Levels · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/levels.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html" aria-current=page>Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="levels">Levels</h1>
+<p>One run is one season. Five levels, five planets, and one long station to fly over. The first levels are the easy first days. The last one is the snapshot, where it all counts.</p>
+<h2 id="the-season-in-one-table">The season in one table</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Planet</th>
+<th>Mini-boss</th>
+<th>Boss</th>
+<th>What is special</th>
+<th>Song</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 · <a href="#level-1--first-steps">First Steps</a></td>
+<td>Peach and violet, one ring</td>
+<td><a href="mini-bosses.html#swap-router">Swap Router</a></td>
+<td><a href="bosses.html#the-sybil-swarm">The Sybil Swarm</a></td>
+<td>Sniper bots</td>
+<td>FIRST STEPS</td>
+</tr>
+<tr>
+<td>2 · <a href="#level-2--daily-use">Daily Use</a></td>
+<td>Blue, no ring</td>
+<td><a href="mini-bosses.html#staking-vault">Staking Vault</a></td>
+<td><a href="bosses.html#the-spam-lord">The Spam Lord</a></td>
+<td>Active and quiet days</td>
+<td>DAILY VOLUME</td>
+</tr>
+<tr>
+<td>3 · <a href="#level-3--protocol-hopping">Protocol Hopping</a></td>
+<td>Lime green, one wide ring</td>
+<td><a href="mini-bosses.html#lending-pool">Lending Pool</a></td>
+<td><a href="bosses.html#the-empty-day">The Empty Day</a></td>
+<td>Nothing extra, just steeper</td>
+<td>EMPTY DAY</td>
+</tr>
+<tr>
+<td>4 · <a href="#level-4--consistent">Consistent</a></td>
+<td>Pink, no ring</td>
+<td><a href="mini-bosses.html#wallet-connect">Wallet Connect</a></td>
+<td><a href="bosses.html#the-nerf">The Nerf</a></td>
+<td>A wave to ride</td>
+<td>RIDE THE WAVE</td>
+</tr>
+<tr>
+<td>5 · <a href="#level-5--season-snapshot">Season Snapshot</a></td>
+<td>Burnt orange, one ring</td>
+<td><a href="mini-bosses.html#season-gauntlet">Season Gauntlet</a></td>
+<td><a href="bosses.html#the-snapshot-gatekeeper">The Snapshot Gatekeeper</a></td>
+<td>Eight quest rings, one chance at each. Sniper bots again</td>
+<td>SNAPSHOT</td>
+</tr>
+</tbody>
+</table></div>
+<p>Look down as you go. A few buildings of the station are drawn in dots on Level 1, more on each level, and on Level 5 the whole city is dots.</p>
+<h2 id="the-clock-of-a-level">The clock of a level</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Level 1</th>
+<th>Levels 2 to 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First wave</td>
+<td>2 s</td>
+<td>3 s</td>
+</tr>
+<tr>
+<td>Mini-boss</td>
+<td>45 s</td>
+<td>55 s</td>
+</tr>
+<tr>
+<td>Boss</td>
+<td>90 s</td>
+<td>100 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>Levels 2 to 5 are counted from the moment you arrive. The boss always leaves you at least 20 seconds after the mini-boss falls, so a slow mini-boss fight pushes it back. The waves stop 3 seconds before a mini-boss and 4 seconds before a boss.</p>
+<p>If six or more enemies are still in the air, the mini-boss waits for you to clear some.</p>
+<h3 id="the-waves">The waves</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Wave</th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drone line</td>
+<td>5 <a href="enemies.html#drone">drones</a></td>
+<td>7</td>
+</tr>
+<tr>
+<td>Drone V</td>
+<td>5 drones</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Drone weave</td>
+<td>7 drones</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Darts</td>
+<td>3 <a href="enemies.html#dart">darts</a></td>
+<td>4</td>
+</tr>
+<tr>
+<td>Sniper bots, Levels 1 and 5 only</td>
+<td>3 <a href="enemies.html#sniper-bot">sniper bots</a></td>
+<td>4</td>
+</tr>
+<tr>
+<td>Gunship</td>
+<td>1 <a href="enemies.html#gunship">gunship</a></td>
+<td>1, with 2 drones</td>
+</tr>
+<tr>
+<td>Rooftops</td>
+<td>2 <a href="enemies.html#turret">turrets</a> and an <a href="enemies.html#airdrop">airdrop</a></td>
+<td>2 turrets. The one airdrop of the level comes right after the mini-boss</td>
+</tr>
+<tr>
+<td>Rocks</td>
+<td>3 <a href="enemies.html#rock">rocks</a></td>
+<td>The same</td>
+</tr>
+</tbody>
+</table></div>
+<p>They always come in the same order, over and over:</p>
+<ul>
+<li><strong>Levels 1 and 5:</strong> line, sniper bots, V, rooftops, darts, gunship, sniper bots, weave, rooftops, rocks.</li>
+<li><strong>Levels 2, 3 and 4:</strong> line, V, rooftops, darts, gunship, weave, rooftops, rocks.</li>
+</ul>
+<p>The order does not start over with a new level. It carries on from where the last one stopped.</p>
+<p><strong>Seconds from one wave to the next, and how many come before the mini-boss:</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Level 1</th>
+<th>Level 2</th>
+<th>Level 3</th>
+<th>Level 4</th>
+<th>Level 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal, gap</td>
+<td>4.6</td>
+<td>4.2</td>
+<td>3.8</td>
+<td>3.4</td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>Normal, waves</td>
+<td>9</td>
+<td>12</td>
+<td>13</td>
+<td>15</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Hard and Nerf, gap</td>
+<td>3.7</td>
+<td>3.4</td>
+<td>3.0</td>
+<td>2.7</td>
+<td>2.6</td>
+</tr>
+<tr>
+<td>Hard and Nerf, waves</td>
+<td>11</td>
+<td>15</td>
+<td>17</td>
+<td>18</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<p>Active days on Level 2 and the Busy Day <a href="perks-and-routes.html#routes">route</a> pack them closer together.</p>
+<h3 id="the-music">The music</h3>
+<p>Every level has its own song. When the <strong>mini-boss</strong> arrives, the same song gets busier: more drums, more bass, extra chords. The <strong>boss</strong> has its own theme. During the <strong>warp</strong> you hear the level's chords with no drums at all. On the title screen it is HOME SCREEN, 82 beats a minute: a slow lo-fi beat, an electric piano and a few bells.</p>
+<hr />
+<h2 id="level-1--first-steps">Level 1 · First Steps</h2>
+<p><img loading="lazy" alt="Level 1, First Steps" src="img/level-1.png" /></p>
+<p><strong>The place.</strong> The station at dusk, all purple, with a peach and violet planet and its ring behind it.</p>
+<p><strong>The story.</strong> Your first day. You swap a little, look around, check in. So does everybody else, and some of them look oddly alike.</p>
+<p><strong>On the card:</strong> "RED LINE = SNIPER LOCK · MOVE!"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What comes (Normal)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 s</td>
+<td>Drone line</td>
+</tr>
+<tr>
+<td>7 s</td>
+<td>Sniper bots</td>
+</tr>
+<tr>
+<td>11 s</td>
+<td>Drone V</td>
+</tr>
+<tr>
+<td>16 s</td>
+<td>Rooftops: two turrets and an airdrop</td>
+</tr>
+<tr>
+<td>20 s</td>
+<td>Darts</td>
+</tr>
+<tr>
+<td>25 s</td>
+<td>Gunship. The SOL is in every second one you break, so this one is practice</td>
+</tr>
+<tr>
+<td>30 s</td>
+<td>Sniper bots</td>
+</tr>
+<tr>
+<td>34 s</td>
+<td>Drone weave</td>
+</tr>
+<tr>
+<td>39 s</td>
+<td>Rooftops again</td>
+</tr>
+<tr>
+<td>45 s</td>
+<td><strong><a href="mini-bosses.html#swap-router">Swap Router</a></strong>, then your first perk</td>
+</tr>
+<tr>
+<td>After it</td>
+<td>Waves again: rocks, then the list from the top</td>
+</tr>
+<tr>
+<td>90 s, or 20 s after the mini-boss</td>
+<td><strong><a href="bosses.html#the-sybil-swarm">The Sybil Swarm</a></strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Watch out for.</strong> The red lines. Everything else here is slow enough to learn from.</p>
+<p><strong>The song: FIRST STEPS.</strong> 104 beats a minute. Synthwave with a driving bass and a tune you can hum. The boss brings HUNDRED COPIES, 112.</p>
+<hr />
+<h2 id="level-2--daily-use">Level 2 · Daily Use</h2>
+<p><img loading="lazy" alt="Level 2, Daily Use" src="img/level-2.png" /></p>
+<p><strong>The place.</strong> Everything turns deep blue. The planet is a plain blue ball, no ring.</p>
+<p><strong>The story.</strong> Now it is a habit. Some days are busy and pay well. Some days nothing happens, and that costs you.</p>
+<p><strong>On the card:</strong> "ACTIVE DAY: KILLS ADD 1.5X · QUIET DAY: GRAB THE SKR"</p>
+<p><strong>What is special.</strong> The chart decides what kind of day it is, and turns every 5 to 8 seconds:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Active day</th>
+<th>Steady</th>
+<th>Quiet day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Your activity drains</td>
+<td>× 0.55</td>
+<td>As usual</td>
+<td>× 2.1</td>
+</tr>
+<tr>
+<td>A kill pays</td>
+<td>× 1.5</td>
+<td>As usual</td>
+<td>As usual</td>
+</tr>
+<tr>
+<td>The station scrolls</td>
+<td>Up to 45% faster</td>
+<td>As usual</td>
+<td>Up to 45% slower</td>
+</tr>
+<tr>
+<td>Waves come</td>
+<td>25% sooner</td>
+<td>As usual</td>
+<td>As usual</td>
+</tr>
+<tr>
+<td>Enemies shoot</td>
+<td>As usual</td>
+<td>As usual</td>
+<td>10% more often</td>
+</tr>
+<tr>
+<td>You also get</td>
+<td>–</td>
+<td>–</td>
+<td>An SKR after 2.4 seconds, then one every 3.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>A little more than a third of the time is active, about as much is quiet, and the rest is steady.</p>
+<p><strong>When.</strong> First wave at 3 seconds, <strong><a href="mini-bosses.html#staking-vault">Staking Vault</a></strong> at 55, <strong><a href="bosses.html#the-spam-lord">The Spam Lord</a></strong> at 100.</p>
+<p><strong>Who you meet.</strong> Everybody but the sniper bots.</p>
+<p><strong>Watch out for.</strong> Quiet days. Go and get the SKR: one coin pays back about two seconds of quiet-day drain on Normal. And do not trust every coin once the boss is here.</p>
+<p><strong>The song: DAILY VOLUME.</strong> 116 beats a minute. House, four on the floor, with chords that skip and a short call and answer. The boss brings SPAM FOLDER, 120.</p>
+<hr />
+<h2 id="level-3--protocol-hopping">Level 3 · Protocol Hopping</h2>
+<p><img loading="lazy" alt="Level 3, Protocol Hopping" src="img/level-3.png" /></p>
+<p><strong>The place.</strong> Green all over. The planet is lime and wears the widest ring of the five.</p>
+<p><strong>The story.</strong> A bit of lending here, a bit of staking there. You are in more places than ever, and it is still one streak. That makes it easy to miss a day.</p>
+<p><strong>On the card:</strong> "THE CLIMB GETS STEEP"</p>
+<p><strong>What is special.</strong> Nothing to ride and nothing to collect. Just more waves, faster shooting and a mini-boss that takes some thinking.</p>
+<p><strong>When.</strong> First wave at 3 seconds, <strong><a href="mini-bosses.html#lending-pool">Lending Pool</a></strong> at 55, <strong><a href="bosses.html#the-empty-day">The Empty Day</a></strong> at 100.</p>
+<p><strong>Who you meet.</strong> Everybody but the sniper bots. On Hard even a drone has 3 health by now.</p>
+<p><strong>Watch out for.</strong> Gunships. They have about two thirds more health than on Level 1 and shoot every 2 seconds. Bring a full gun.</p>
+<p><strong>The song: EMPTY DAY.</strong> 92 beats a minute, half-time and spacious, with a deep bass and echoing bells. The boss brings STREAK ZERO, 98. It is the slowest level song of the five. Do not let that fool you.</p>
+<hr />
+<h2 id="level-4--consistent">Level 4 · Consistent</h2>
+<p><img loading="lazy" alt="Level 4, Consistent" src="img/level-4.png" /></p>
+<p><strong>The place.</strong> Pink and magenta, with a pink planet. More than half the city is dots now.</p>
+<p><strong>The story.</strong> You keep showing up. That is the whole trick, and it works, right until the morning somebody changes the rules.</p>
+<p><strong>On the card:</strong> "STAY ON THE WAVE · IT PAYS ACTIVITY"</p>
+<p><strong>What is special.</strong> A wave of dots rolls down the field. Stay on it and it lights up behind you:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How close to the middle of the wave</td>
+<td>Within 2.6 units</td>
+<td>Within 2.1 units</td>
+</tr>
+<tr>
+<td>Every 4 seconds on it is a check-in</td>
+<td>+3 activity, 200 points</td>
+<td>+2 activity, 300 points</td>
+</tr>
+<tr>
+<td>Every 7 check-ins</td>
+<td>A shield: "7-DAY STREAK · SHIELD UP"</td>
+<td>The same</td>
+</tr>
+</tbody>
+</table></div>
+<p>On Hard and Nerf a check-in pays 40% of that while you hold more than 70 activity. The 4 seconds add up, so you may hop off to dodge and come back. If you never leave it, the first streak is yours about 30 seconds into the level. The wave goes away 3 seconds before the mini-boss, comes back after it, and stops for good 4 seconds before the boss.</p>
+<p><strong>When.</strong> First wave at 3 seconds, <strong><a href="mini-bosses.html#wallet-connect">Wallet Connect</a></strong> at 55, <strong><a href="bosses.html#the-nerf">The Nerf</a></strong> at 100.</p>
+<p><strong>Who you meet.</strong> Everybody but the sniper bots.</p>
+<p><strong>Watch out for.</strong> Riding straight into something because the dots went there. The wave pays 3 points of activity, a hit costs 5.</p>
+<p><strong>The song: RIDE THE WAVE.</strong> 122 beats a minute. Uplifting trance with a rolling bass and a tune that climbs. The boss brings RED CANDLES, 126, where it all comes down again.</p>
+<hr />
+<h2 id="level-5--season-snapshot">Level 5 · Season Snapshot</h2>
+<p><img loading="lazy" alt="Level 5, Season Snapshot" src="img/level-5.png" /></p>
+<p><strong>The place.</strong> Red and burnt orange, a ringed orange planet, and the whole city in dots.</p>
+<p><strong>The story.</strong> The window is closing. Do your last chores, get your name in, and stand in the right place when the picture is taken.</p>
+<p><strong>On the card:</strong> "CATCH ALL 8 QUEST RINGS · ONE CHANCE EACH"</p>
+<p><img loading="lazy" alt="A quest ring" src="img/quest-ring.png" /></p>
+<p><strong>What is special.</strong> Eight gold rings float in, spread over the whole level, and <strong>each one comes only once</strong>. The last is in the middle of the boss fight.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Ring</th>
+<th>When it comes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 CHECK IN, 2 SWAP, 3 STAKE, 4 OPEN AN APP</td>
+<td>On the way to the mini-boss: 4 seconds in, then one every 10 seconds</td>
+</tr>
+<tr>
+<td>5 SIGN IN</td>
+<td>In the mini-boss fight, about 5 seconds in</td>
+</tr>
+<tr>
+<td>6 VOTE, 7 CLAIM</td>
+<td>After the mini-boss: 2 and 8 seconds after it falls</td>
+</tr>
+<tr>
+<td>8 CHECK OUT</td>
+<td>In the boss fight, about 17 seconds in, right after its second snapshot</td>
+</tr>
+</tbody>
+</table></div>
+<p>A ring takes 3 to 7 seconds to reach you, so there is time to look and move. In a fight the game calls it out: "QUEST RING INBOUND". Beat the mini-boss before its ring has come and the ring turns up in the next part instead, so speed never costs you one.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Size, from the middle to the edge</td>
+<td>3.6 units</td>
+<td>3.1 units</td>
+</tr>
+<tr>
+<td>Each one pays</td>
+<td>+1 activity, 500 points</td>
+<td>+1 activity, 750 points</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What they are for.</strong> When the eighth has come and gone, the ones you caught become the <strong>Genesis Token</strong>, with a full ultimate to spend it on, right there in the boss fight:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rings caught</th>
+<th>You get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8</td>
+<td>The full Genesis attack, with a shield, +5 activity and 10 seconds of boosted guns. And 5,000 points (7,500 on Hard and Nerf)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>A weaker attack with a smaller blast, and 2,500 points (3,750)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Weaker still, and 1,000 points (1,500)</td>
+</tr>
+<tr>
+<td>5 or fewer</td>
+<td>No Genesis attack this season</td>
+</tr>
+</tbody>
+</table></div>
+<p>The eight blocks under your activity keep count: white is caught, red is missed. What the attack does is in <a href="coins-and-power-ups.html#the-genesis-token">Coins and Power-ups</a>. Beat the boss before the last ring and there is no token, so if you have seven, give it time.</p>
+<p><strong>When.</strong> First wave at 3 seconds, <strong><a href="mini-bosses.html#season-gauntlet">Season Gauntlet</a></strong> at 55, <strong><a href="bosses.html#the-snapshot-gatekeeper">The Snapshot Gatekeeper</a></strong> at 100.</p>
+<p><strong>Who you meet.</strong> Everybody, sniper bots included.</p>
+<p><strong>Watch out for.</strong> Red lines while your eyes are on a ring. And do not chase a ring into the boss's fire: a hit costs more than a ring pays.</p>
+<p><strong>The song: SNAPSHOT.</strong> 128 beats a minute. Techno with a squelching bass, tight hats and one stubborn riff. The boss brings CUTOFF TIME, 132, the fastest song in the game.</p>
+<hr />
+<h2 id="between-two-levels">Between two levels</h2>
+<p>Every boss ends the same way, in this order:</p>
+<ol>
+<li><strong>The coins.</strong> For 2.6 seconds the field is quiet and everything the boss dropped flies to your ship, one coin after another. You can still fly, but you do not have to chase anything.</li>
+<li><strong>The cards.</strong> Two <a href="perks-and-routes.html#routes">routes</a> come up. Nothing moves until you pick one.</li>
+<li><strong>The jump.</strong> The ship eases into the warp, 6 seconds in all. The next planet comes out of the light about halfway, and the first wave gives you a moment to look at it.</li>
+</ol>
+<p>Nothing can hit you and nothing drains in between. If you were below your starting activity, you are topped back up to it: 60 on Normal, 70 on Hard and Nerf.</p>
+<h2 id="after-level-5">After Level 5</h2>
+<p>There is no last level. Beat the Gatekeeper, open the next <a href="ships.html">ship</a>, and the banner says "SEASON 2 · LEVEL 1 · FIRST STEPS". Same planets, same songs, same bosses, harder. A new season starts a bit easier than the level you just finished, and well above where the last season started.</p>
+<p><strong>What grows, season by season:</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Season 1, Level 1</th>
+<th>Season 1, Level 5</th>
+<th>Season 2, Level 1</th>
+<th>Season 2, Level 5</th>
+<th>Season 3, Level 1</th>
+<th>Season 3, Level 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drone health, Normal / Hard</td>
+<td>1 / 2</td>
+<td>3 / 3</td>
+<td>2 / 2</td>
+<td>3 / 4</td>
+<td>2 / 3</td>
+<td>4 / 5</td>
+</tr>
+<tr>
+<td>Gunship health, Normal / Hard</td>
+<td>30 / 38</td>
+<td>69 / 86</td>
+<td>45 / 56</td>
+<td>83 / 104</td>
+<td>59 / 74</td>
+<td>98 / 122</td>
+</tr>
+<tr>
+<td>Drone speed</td>
+<td>11</td>
+<td>15.4</td>
+<td>12.6</td>
+<td>17.1</td>
+<td>14.3</td>
+<td>18.7</td>
+</tr>
+<tr>
+<td>How often enemies shoot, Normal</td>
+<td>× 1</td>
+<td>× 1.48</td>
+<td>× 1.26</td>
+<td>× 1.78</td>
+<td>× 1.46</td>
+<td>× 1.97</td>
+</tr>
+<tr>
+<td>How often enemies shoot, Hard</td>
+<td>× 1.15</td>
+<td>× 1.7</td>
+<td>× 1.36</td>
+<td>× 1.91</td>
+<td>× 1.56</td>
+<td>× 2.12</td>
+</tr>
+<tr>
+<td>Mini-boss health</td>
+<td>170</td>
+<td>381</td>
+<td>209</td>
+<td>435</td>
+<td>247</td>
+<td>488</td>
+</tr>
+<tr>
+<td>Boss health</td>
+<td>520 (442 on Normal)</td>
+<td>1,352</td>
+<td>676</td>
+<td>1,509</td>
+<td>832</td>
+<td>1,664</td>
+</tr>
+</tbody>
+</table></div>
+<p>Measured against its Level 1 health, an ordinary enemy gains 48% with every season, a boss 30% and a mini-boss 23%. From Season 2 the waves come every 2.9 seconds on Normal and every 2.6 on Hard and Nerf, on every level.</p>
+<p>What never changes: how fast enemy shots fly, how big the waves are, and the timing of every boss's special attack. The snapshot always gives you the same time to get into the frame. It just gives you more company.</p>
+<p><strong>Health in Season 2:</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Mini-boss</th>
+<th>Boss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>209</td>
+<td>676</td>
+</tr>
+<tr>
+<td>2</td>
+<td>234</td>
+<td>885</td>
+</tr>
+<tr>
+<td>3</td>
+<td>325</td>
+<td>1,092</td>
+</tr>
+<tr>
+<td>4</td>
+<td>371</td>
+<td>1,300</td>
+</tr>
+<tr>
+<td>5</td>
+<td>435</td>
+<td>1,509</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

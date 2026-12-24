@@ -1,0 +1,775 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ships · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/ships.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html" aria-current=page>Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html">Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="ships">Ships</h1>
+<p>There are five ships. You start with the Scout. Every time you beat the boss of Level 5, the next ship in line opens. No ship can be bought: you earn every one of them by flying.</p>
+<p>All five fire on their own. Each has its own gun, one <strong>special</strong> (the button that recharges by itself) and one <strong>ultimate</strong> (the button that charges as you destroy things).</p>
+<h2 id="all-five-at-a-glance">All five at a glance</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Scout</th>
+<th>Prospector</th>
+<th>Vanguard</th>
+<th>Luminary</th>
+<th>Sovereign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Opens with</strong></td>
+<td>Open from the start</td>
+<td>1st Level 5 win</td>
+<td>2nd Level 5 win</td>
+<td>3rd Level 5 win</td>
+<td>A Level 5 win on <strong>Hard</strong>, once the other four are open</td>
+</tr>
+<tr>
+<td><strong>Gun</strong></td>
+<td>Twin cannons</td>
+<td>Piercing lance</td>
+<td>Wide fan</td>
+<td>Twin cannons</td>
+<td>Heavy fan</td>
+</tr>
+<tr>
+<td><strong>Damage a second, gun level 1 → 4</strong></td>
+<td>12.0 → 30.8</td>
+<td>9.0 → 17.1 (21.6 → 42.8 in BOOST)</td>
+<td>16.2 → 36.8</td>
+<td>12.0 → 31.5</td>
+<td>12.0 → 30.8</td>
+</tr>
+<tr>
+<td><strong>Top edge to bottom edge</strong></td>
+<td>0.90 s</td>
+<td>0.82 s</td>
+<td>1.10 s</td>
+<td>0.92 s</td>
+<td>0.98 s</td>
+</tr>
+<tr>
+<td><strong>A hit costs (Normal / Hard)</strong></td>
+<td>5 / 6</td>
+<td>6 / 7.2</td>
+<td>4.3 / 5.1</td>
+<td>5 / 6</td>
+<td>4.3 / 5.1</td>
+</tr>
+<tr>
+<td><strong>Hitbox, next to the Scout's</strong></td>
+<td>100%</td>
+<td>84%</td>
+<td>129%</td>
+<td>98%</td>
+<td>111%</td>
+</tr>
+<tr>
+<td><strong>Special</strong></td>
+<td>ROLL</td>
+<td>BOOST</td>
+<td>BARRIER</td>
+<td>FLARE</td>
+<td>STAKE</td>
+</tr>
+<tr>
+<td><strong>Special, press to press</strong></td>
+<td>2.4 s</td>
+<td>9.5 s</td>
+<td>10 s</td>
+<td>9.2 s</td>
+<td>12 s</td>
+</tr>
+<tr>
+<td><strong>Ultimate</strong></td>
+<td>SWARM</td>
+<td>RAIL</td>
+<td>WAVE</td>
+<td>DAWN</td>
+<td>CLAIM</td>
+</tr>
+<tr>
+<td><strong>Ultimate, on one enemy / on a boss</strong></td>
+<td>63 / 63</td>
+<td>77 / 77</td>
+<td>40 / 70</td>
+<td>22 / 140</td>
+<td>32–64 / 32–64</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reading-the-numbers">Reading the numbers</h3>
+<ul>
+<li><strong>Units.</strong> The screen is about 34 units tall, and about 81 units wide on a Seeker.</li>
+<li><strong>Damage.</strong> For scale, on Level 1 in Normal: a drone has 1 health, a gunship 30 and the boss 442.</li>
+<li><strong>Damage a second</strong> counts every shot landing, at a steady 60 frames a second. If the frame rate wobbles, the real figure can be a few percent off.</li>
+<li><strong>Gun level</strong> is the four PWR blocks at the bottom left. A SOL coin adds one, a hit takes one away. Every run starts at level 1.</li>
+<li><strong>Range.</strong> Every ship's shots fade after 72 units. That is most of the screen.</li>
+<li><strong>After a hit</strong> your activity also drains 2.2 times as fast for 2 seconds. That is about 2.4 more points on top of the cost in the table, whatever you fly.</li>
+</ul>
+<h3 id="ranks-and-paint">Ranks and paint</h3>
+<p><img loading="lazy" alt="The five ships, each in its everyday colours and in its Genesis paint" src="img/ranks.png" /></p>
+<p>Every ship has a rank, from one star for the Scout to five for the Sovereign. You see the stars beside its name on the title screen.</p>
+<p>If you connect a wallet that holds a <strong>Seeker Genesis Token</strong>, all your ships change into their Genesis paint, on the title screen and in the game, and their stars light up:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Ship</th>
+<th>Everyday</th>
+<th>Genesis paint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>★</td>
+<td>Scout</td>
+<td>White and red</td>
+<td>Green, purple wing tips</td>
+</tr>
+<tr>
+<td>★★</td>
+<td>Prospector</td>
+<td>White and gold</td>
+<td>Blue, icy wing tips</td>
+</tr>
+<tr>
+<td>★★★</td>
+<td>Vanguard</td>
+<td>Pale teal</td>
+<td>Purple, green wing tips</td>
+</tr>
+<tr>
+<td>★★★★</td>
+<td>Luminary</td>
+<td>Cream and green</td>
+<td>Gold, white wing tips</td>
+</tr>
+<tr>
+<td>★★★★★</td>
+<td>Sovereign</td>
+<td>Cream and purple</td>
+<td>Black, gold wing tips</td>
+</tr>
+</tbody>
+</table></div>
+<p>It is only paint. It opens no ship and changes no damage, no activity and no score.</p>
+<h3 id="charging-the-ultimate">Charging the ultimate</h3>
+<p>Every kill fills the ring around the button. It works the same for all five ships.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Kill</th>
+<th>Charge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rock</td>
+<td>1.4%</td>
+</tr>
+<tr>
+<td>Clone of the first boss</td>
+<td>2%</td>
+</tr>
+<tr>
+<td>Drone</td>
+<td>2.5%</td>
+</tr>
+<tr>
+<td>Dart</td>
+<td>2.8%</td>
+</tr>
+<tr>
+<td>Sniper bot</td>
+<td>3%</td>
+</tr>
+<tr>
+<td>Turret</td>
+<td>3.5%</td>
+</tr>
+<tr>
+<td><a href="enemies.html#airdrop">Airdrop</a> on a roof</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>Gunship</td>
+<td>8.5%</td>
+</tr>
+<tr>
+<td><a href="mini-bosses.html">Mini-boss</a> or <a href="bosses.html">boss</a></td>
+<td>20%</td>
+</tr>
+</tbody>
+</table></div>
+<p>That is 40 drones, or 12 gunships, from empty to full. On Normal you take off half charged. On Hard and Nerf you start empty. A <strong>GEOD</strong> coin fills it in one go, and the Point Farmer <a href="perks-and-routes.html">perk</a> makes every kill count 1.4 times. Kills made by an ultimate count towards the next one.</p>
+<hr />
+<h2 id="scout">Scout</h2>
+<p><img loading="lazy" alt="Scout" src="img/ship-scout.png" /></p>
+<p><em>The all-rounder. No best gun, no worst weakness, and a dodge that is nearly always ready.</em></p>
+<p><strong>How to unlock:</strong> you already have it.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stat</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top speed</td>
+<td>34</td>
+<td>Edge to edge, top to bottom, in 0.90 s</td>
+</tr>
+<tr>
+<td>Handling</td>
+<td>12</td>
+<td>The snappiest of the five. It goes where your thumb goes</td>
+</tr>
+<tr>
+<td>Armour</td>
+<td>1.0</td>
+<td>A hit costs the standard price: 5 on Normal, 6 on Hard</td>
+</tr>
+<tr>
+<td>Hitbox</td>
+<td>0.45</td>
+<td>A shot has to pass within 0.90 units to touch you</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gun: twin cannons</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Shots per burst</th>
+<th>Damage per shot</th>
+<th>Spread</th>
+<th>Bursts a second</th>
+<th>Damage a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>1 each</td>
+<td>Straight</td>
+<td>6.0</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1 each</td>
+<td>Straight</td>
+<td>7.5</td>
+<td>15.0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>4</td>
+<td>2 × 1, 2 × 0.6</td>
+<td>Up to 2.9° each side</td>
+<td>7.5</td>
+<td>24.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6</td>
+<td>2 × 1, 2 × 0.6, 2 × 0.45</td>
+<td>Up to 6.9° each side</td>
+<td>7.5</td>
+<td>30.8</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Special: ROLL.</strong> Nothing can touch you for 0.6 seconds: not shots, not ramming, not a beam. It is ready again 1.8 seconds after it ends. It does no damage and does not clear shots, so roll <em>through</em> them. Watch out for one thing: a fake coin with a real-looking name still bites in the middle of a roll.</p>
+<p><strong>Ultimate: SWARM.</strong> Every enemy shot on the screen vanishes, and 14 homing missiles go hunting. Each does 4.5 damage, to a boss as well. They spread out over whoever is there, or all pile onto one target for 63.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>ROLL</th>
+<th>SWARM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="ROLL" src="img/scout-special.png" /></td>
+<td><img loading="lazy" alt="SWARM" src="img/scout-ultimate.png" /></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to fly it:</strong> roll early and roll often. One is ready every 2.4 seconds, so saving it is a waste. Keep SWARM for the moment the screen fills up: wiping the shots is worth more than the missiles.</p>
+<hr />
+<h2 id="prospector">Prospector</h2>
+<p><img loading="lazy" alt="Prospector" src="img/ship-prospector.png" /></p>
+<p><em>Fast, thin and fragile, with a lance that goes straight through things.</em></p>
+<p><strong>How to unlock:</strong> beat Level 5 once, on Normal or Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stat</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top speed</td>
+<td>40</td>
+<td>The fastest: edge to edge in 0.82 s</td>
+</tr>
+<tr>
+<td>Handling</td>
+<td>8.5</td>
+<td>It slides a little before it bites. Start your turn early</td>
+</tr>
+<tr>
+<td>Armour</td>
+<td>1.2</td>
+<td>Hits cost 20% more: 6 on Normal, 7.2 on Hard</td>
+</tr>
+<tr>
+<td>Hitbox</td>
+<td>0.38</td>
+<td>The smallest. A shot has to pass within 0.83 units</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gun: lance.</strong> One heavy bolt, dead ahead. It passes through the first enemy and hits a second one behind it. Against mini-bosses and bosses it does 10% more damage.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Shots per burst</th>
+<th>Damage per shot</th>
+<th>Bursts a second</th>
+<th>Damage a second</th>
+<th>On a boss</th>
+<th>On a boss, in BOOST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>1.8</td>
+<td>5.0</td>
+<td>9.0</td>
+<td>9.9</td>
+<td>23.8</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>2.15</td>
+<td>5.5</td>
+<td>11.7</td>
+<td>12.9</td>
+<td>28.4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>1</td>
+<td>2.5</td>
+<td>6.0</td>
+<td>15.0</td>
+<td>16.5</td>
+<td>41.3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1</td>
+<td>2.85</td>
+<td>6.0</td>
+<td>17.1</td>
+<td>18.8</td>
+<td>47.0</td>
+</tr>
+</tbody>
+</table></div>
+<p>There is no spread at any level.</p>
+<p><strong>Special: BOOST.</strong> For 2.5 seconds the lance fires more than twice as fast (12 to 15 bolts a second), and each bolt can hit four enemies in a row instead of two. It is ready again 7 seconds after it ends. It does <strong>not</strong> protect you.</p>
+<p>Press it every time it is ready and your average on a boss is 13.5, 16.9, 23.0 and 26.2 damage a second at gun levels 1 to 4.</p>
+<p><strong>Ultimate: RAIL.</strong> A beam down your lane for 1.4 seconds. It burns everything in front of you for 77 damage in all, a boss as well, and erases the shots in its path. The beam is 4.8 units wide and moves with you, so you can sweep it. You can still be hit from outside it.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>BOOST</th>
+<th>RAIL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="BOOST" src="img/prospector-special.png" /></td>
+<td><img loading="lazy" alt="RAIL" src="img/prospector-ultimate.png" /></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to fly it:</strong> line things up. Two enemies in one lane is double damage. Save BOOST for the mini-boss and the boss, stay level with them, and get out of the way when small fry come from the sides. There is nothing in your kit that hides you.</p>
+<hr />
+<h2 id="vanguard">Vanguard</h2>
+<p><img loading="lazy" alt="Vanguard" src="img/ship-vanguard.png" /></p>
+<p><em>A flying wall. Slow, wide and hard to hurt.</em></p>
+<p><strong>How to unlock:</strong> beat Level 5 a second time, on Normal or Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stat</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top speed</td>
+<td>29</td>
+<td>The slowest: edge to edge in 1.10 s</td>
+</tr>
+<tr>
+<td>Handling</td>
+<td>7.5</td>
+<td>The heaviest. Plan your moves</td>
+</tr>
+<tr>
+<td>Armour</td>
+<td>0.85</td>
+<td>Hits cost 15% less: 4.3 on Normal, 5.1 on Hard</td>
+</tr>
+<tr>
+<td>Hitbox</td>
+<td>0.58</td>
+<td>The biggest. A shot within 1.03 units touches you</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gun: wide fan</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Shots per burst</th>
+<th>Damage per shot</th>
+<th>Spread</th>
+<th>Bursts a second</th>
+<th>Damage a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5</td>
+<td>1.1, 2 × 0.5, 2 × 0.3</td>
+<td>Up to 8.0° each side</td>
+<td>6.0</td>
+<td>16.2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>7</td>
+<td>1.15, 2 × 0.55, 2 × 0.35, 2 × 0.25</td>
+<td>Up to 10.3° each side</td>
+<td>6.7</td>
+<td>23.0</td>
+</tr>
+<tr>
+<td>3</td>
+<td>7</td>
+<td>1.25, 2 × 0.6, 2 × 0.4, 2 × 0.3</td>
+<td>Up to 10.3° each side</td>
+<td>6.7</td>
+<td>25.7</td>
+</tr>
+<tr>
+<td>4</td>
+<td>9</td>
+<td>1.4, 2 × 0.7, 2 × 0.45, 2 × 0.35, 2 × 0.25</td>
+<td>Up to 16.0° each side</td>
+<td>7.5</td>
+<td>36.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>The best total of any gun, but only if the whole fan lands. From the left half of the screen the outer shots fly past a boss, and level 4 drops from 36.8 to 27.7.</p>
+<p><strong>Special: BARRIER.</strong> A bubble 3.2 units around the ship for 2 seconds. Every enemy shot that enters it is gone, and nothing can touch you. It is ready again 8 seconds after it ends. It does not hurt anyone.</p>
+<p><strong>Ultimate: WAVE.</strong> A ring rolls out from the ship for 0.8 seconds. It erases every shot it passes and hits each enemy once: 40 to normal enemies, 70 to a mini-boss or a boss. You are untouchable while it runs.</p>
+<p>It reaches 34 units, which is less than half the screen. Bosses park on the far right, so from the left edge the ring never gets there. Fly at least a third of the way in before you press it.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>BARRIER</th>
+<th>WAVE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="BARRIER" src="img/vanguard-special.png" /></td>
+<td><img loading="lazy" alt="WAVE" src="img/vanguard-ultimate.png" /></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to fly it:</strong> get close. The fan, the ring and the bubble all like short range, and you are the ship that can afford it. Do not weave between shots like a Scout; pop the BARRIER and go through.</p>
+<hr />
+<h2 id="luminary">Luminary</h2>
+<p><img loading="lazy" alt="Luminary" src="img/ship-luminary.png" /></p>
+<p><em>Twin cannons, two loyal wingmen and a boss-sized flash of light.</em></p>
+<p><strong>How to unlock:</strong> beat Level 5 a third time, on Normal or Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stat</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top speed</td>
+<td>34</td>
+<td>As fast as the Scout: edge to edge in 0.92 s</td>
+</tr>
+<tr>
+<td>Handling</td>
+<td>11</td>
+<td>Snappy, a hair behind the Scout</td>
+</tr>
+<tr>
+<td>Armour</td>
+<td>1.0</td>
+<td>Hits cost the standard 5 on Normal, 6 on Hard</td>
+</tr>
+<tr>
+<td>Hitbox</td>
+<td>0.44</td>
+<td>A shot has to pass within 0.89 units</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gun: twin cannons</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Shots per burst</th>
+<th>Damage per shot</th>
+<th>Spread</th>
+<th>Bursts a second</th>
+<th>Damage a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>1 each</td>
+<td>Straight</td>
+<td>6.0</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1.05 each</td>
+<td>Straight</td>
+<td>7.5</td>
+<td>15.8</td>
+</tr>
+<tr>
+<td>3</td>
+<td>4</td>
+<td>2 × 1.1, 2 × 0.5</td>
+<td>Up to 2.9° each side</td>
+<td>7.5</td>
+<td>24.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6</td>
+<td>2 × 1.15, 2 × 0.55, 2 × 0.4</td>
+<td>Up to 6.9° each side</td>
+<td>7.5</td>
+<td>31.5</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Special: FLARE.</strong> Two wingmen circle the ship for 3 seconds and shoot at whatever is nearest, one target each when there are two. Between them they fire 38 bolts of 1.15 damage, about 44 in all. Against mini-bosses and bosses a bolt does 55% of that, about 24 in all. FLARE is ready again 6.2 seconds after it ends. The wingmen do not block or erase anything, so keep dodging.</p>
+<p><strong>Ultimate: DAWN.</strong> Pillars of light strike up to four lanes, starting with the enemies nearest to you. Normal enemies take 22, a mini-boss or a boss takes 140: the hardest single hit any ship's own ultimate has. It clears no shots, heals nothing and does not protect you.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>FLARE</th>
+<th>DAWN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="FLARE" src="img/luminary-special.png" /></td>
+<td><img loading="lazy" alt="DAWN" src="img/luminary-ultimate.png" /></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to fly it:</strong> press FLARE whenever it is ready and let the wingmen deal with the sides. Save DAWN for something with a health bar. The best target of all is Level 3's mini-boss, the <a href="mini-bosses.html#lending-pool">Lending Pool</a>: two ships that share one health bar. DAWN hits both, and in your first season that is enough to finish it in one press, even from full health.</p>
+<hr />
+<h2 id="sovereign">Sovereign</h2>
+<p><img loading="lazy" alt="Sovereign" src="img/ship-sovereign.png" /></p>
+<p><em>Takes what they throw at it, and throws it back.</em></p>
+<p><strong>How to unlock:</strong> open the other four first, then beat Level 5 on <strong>Hard</strong>. A win on Normal does not open it.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stat</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top speed</td>
+<td>32</td>
+<td>A little slow: edge to edge in 0.98 s</td>
+</tr>
+<tr>
+<td>Handling</td>
+<td>9</td>
+<td>Weighty but honest</td>
+</tr>
+<tr>
+<td>Armour</td>
+<td>0.85</td>
+<td>Hits cost 15% less: 4.3 on Normal, 5.1 on Hard</td>
+</tr>
+<tr>
+<td>Hitbox</td>
+<td>0.50</td>
+<td>On the big side. A shot within 0.95 units touches you</td>
+</tr>
+<tr>
+<td>Kill bonus</td>
+<td>× 1.15</td>
+<td>Every kill adds 15% more activity. No other ship has this</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gun: heavy fan</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Shots per burst</th>
+<th>Damage per shot</th>
+<th>Spread</th>
+<th>Bursts a second</th>
+<th>Damage a second</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>3</td>
+<td>1.1, 2 × 0.45</td>
+<td>Up to 4.0° each side</td>
+<td>6.0</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>5</td>
+<td>1.15, 2 × 0.5, 2 × 0.3</td>
+<td>Up to 8.0° each side</td>
+<td>6.7</td>
+<td>18.3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>5</td>
+<td>1.3, 2 × 0.6, 2 × 0.35</td>
+<td>Up to 8.0° each side</td>
+<td>6.7</td>
+<td>21.3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>7</td>
+<td>1.4, 2 × 0.65, 2 × 0.45, 2 × 0.25</td>
+<td>Up to 12.6° each side</td>
+<td>7.5</td>
+<td>30.8</td>
+</tr>
+</tbody>
+</table></div>
+<p>Like the Vanguard's, this fan wants to be close. From the left half of the screen a boss only takes 20.2 a second at level 4.</p>
+<p><strong>Special: STAKE.</strong> You get 1 activity, and for 3 seconds nothing costs you any: the drain stops, hits do nothing, and even a fake coin comes free. A gold ring 2.6 units around the ship catches every shot that reaches it. When the 3 seconds are up, as many as 8 of the caught shots fly back and home in for 4 damage each, 32 at most. It is ready again 9 seconds after it ends.</p>
+<p><strong>Ultimate: CLAIM.</strong> You get 6 activity, and every enemy shot on the screen turns to gold and hunts down an enemy for 4 damage. At least 8 fly even if the screen was empty, and at most 16, so that is 32 to 64 damage, on bosses as well. Nothing can touch you for 0.8 seconds.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>STAKE</th>
+<th>CLAIM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="STAKE" src="img/sovereign-special.png" /></td>
+<td><img loading="lazy" alt="CLAIM" src="img/sovereign-ultimate.png" /></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to fly it:</strong> go where the shots are. STAKE in the thick of it, not on the edge, because eight caught shots are a free volley. Press CLAIM when the screen is full, or when your activity is not.</p>
+<hr />
+<h2 id="good-to-know">Good to know</h2>
+<ul>
+<li>You finish a run in the ship you started it with. A ship you open in the middle of a run is ready for the next one.</li>
+<li>Overclock, a <a href="perks-and-routes.html">perk</a>, adds 30% to the gun, the special <strong>and</strong> the ultimate.</li>
+<li>With a <strong>Genesis Token</strong> aboard, your next ultimate is the Genesis one, whatever you fly. See <a href="coins-and-power-ups.html#the-genesis-token">Coins and Power-ups</a>.</li>
+</ul>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

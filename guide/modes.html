@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modes · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/modes.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html" aria-current=page>Modes</a><a href="levels.html">Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="modes">Modes</h1>
+<ul>
+<li><strong>Normal</strong> is for seeing everything. Coins fall from the waves and you take off half charged.</li>
+<li><strong>Hard</strong> is for points, and for the last ship. More of everything, faster, and almost no coins.</li>
+<li><strong>Nerf</strong> is Hard with a balance patch that never stops. It is unfair on purpose.</li>
+</ul>
+<p>Normal and Hard are open from the start. Pick a mode on the title screen, or in the menu. A change made in the middle of a run counts from the next one. Each mode keeps its own best score.</p>
+<h2 id="side-by-side">Side by side</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard</th>
+<th>Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>You start with</strong></td>
+<td>60 activity</td>
+<td>70 activity</td>
+<td>70 activity</td>
+</tr>
+<tr>
+<td><strong>Topped back up after each boss, if you are lower, to</strong></td>
+<td>60</td>
+<td>70</td>
+<td>70</td>
+</tr>
+<tr>
+<td><strong>Ultimate at the start</strong></td>
+<td>Half charged</td>
+<td>Empty</td>
+<td>Empty</td>
+</tr>
+<tr>
+<td><strong>Activity drains</strong></td>
+<td>1 a second</td>
+<td>1 a second</td>
+<td>1 a second</td>
+</tr>
+<tr>
+<td><strong>A hit costs</strong> (standard armour)</td>
+<td>5</td>
+<td>6</td>
+<td>6</td>
+</tr>
+<tr>
+<td><strong>An SKR coin gives</strong></td>
+<td>4</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>Kills above 70 activity</strong></td>
+<td>Pay in full</td>
+<td>Pay 40%</td>
+<td>Pay 40%</td>
+</tr>
+<tr>
+<td><strong>Coins from ordinary waves</strong></td>
+<td>Yes</td>
+<td>None</td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Coins from a boss</strong></td>
+<td>GEOD, USDC, SKR</td>
+<td>SOL, GEOD, SKR</td>
+<td>SOL, GEOD, SKR</td>
+</tr>
+<tr>
+<td><strong>Time between waves</strong></td>
+<td>4.6 s on Level 1, down to 3.2 s on Level 5</td>
+<td>A fifth shorter: 3.7 s down to 2.6 s</td>
+<td>As Hard</td>
+</tr>
+<tr>
+<td><strong>Wave size</strong></td>
+<td>5 to 7 drones, 3 darts or sniper bots, or 1 gunship</td>
+<td>2 more drones, 1 more dart or sniper bot, and 2 drones with every gunship</td>
+<td>As Hard</td>
+</tr>
+<tr>
+<td><strong>Enemy health</strong></td>
+<td>Standard</td>
+<td>25% more, rounded up. A drone takes 2 damage instead of 1</td>
+<td>As Hard</td>
+</tr>
+<tr>
+<td><strong>Mini-boss and boss health</strong></td>
+<td>Standard, but the very first boss has 15% less</td>
+<td>Standard</td>
+<td>Standard</td>
+</tr>
+<tr>
+<td><strong>Enemies fire</strong></td>
+<td>Standard</td>
+<td>15% faster, and their shots fly 10% faster</td>
+<td>As Hard</td>
+</tr>
+<tr>
+<td><strong>A drone takes the shot when it can</strong></td>
+<td>35% of the time</td>
+<td>55% of the time</td>
+<td>55% of the time</td>
+</tr>
+<tr>
+<td><strong>Shots on the screen at once</strong></td>
+<td>Up to 36</td>
+<td>Up to 52</td>
+<td>Up to 52</td>
+</tr>
+<tr>
+<td><strong>Score</strong></td>
+<td>× 1</td>
+<td>× 1.5</td>
+<td>× 1.5</td>
+</tr>
+<tr>
+<td><strong>Perk slots</strong></td>
+<td>3</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Perks to pick from</strong></td>
+<td>3</td>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Live patches</strong></td>
+<td>No</td>
+<td>No</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td><strong>The wave on Level 4: how far from its middle still counts</strong></td>
+<td>2.6 units</td>
+<td>2.1 units</td>
+<td>2.1 units</td>
+</tr>
+<tr>
+<td><strong>A check-in on it pays</strong></td>
+<td>3</td>
+<td>2 (0.8 above 70 activity)</td>
+<td>As Hard</td>
+</tr>
+<tr>
+<td><strong>Quest rings on Level 5: from the middle to the edge</strong></td>
+<td>3.6 units</td>
+<td>3.1 units</td>
+<td>As Hard</td>
+</tr>
+</tbody>
+</table></div>
+<p>A few boss attacks ignore the limit on shots, so that a ring is always a full ring. The Power User Route raises the limit by 12.</p>
+<p><strong>After Level 5</strong> the run flies on into the next season: the same five levels, tougher. From the second season on, Normal also tightens up: waves come 10% sooner and enemies fire 7% faster. Hard is already past that pace. The full climb is on the <a href="levels.html">Levels</a> page.</p>
+<h2 id="what-opens-what">What opens what</h2>
+<p>No ship and no mode can be bought. You open all of them by beating the boss of Level 5.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>You beat Level 5 on</th>
+<th>What opens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Normal</strong></td>
+<td>The next ship in line: Prospector, then Vanguard, then Luminary. Never the Sovereign</td>
+</tr>
+<tr>
+<td><strong>Hard</strong></td>
+<td>The next ship in line, the Sovereign included</td>
+</tr>
+<tr>
+<td><strong>Nerf</strong></td>
+<td>Nothing. You get to say you did it</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>One win, one ship, always in order:</strong> Scout, Prospector, Vanguard, Luminary, Sovereign. You cannot skip ahead.</li>
+<li><strong>The Sovereign is last,</strong> and its win has to be on Hard, with the other four already open. That makes four wins in all, and at least the last one on Hard.</li>
+<li><strong>Any ship will do.</strong> You do not have to win with the newest one.</li>
+<li><strong>It all adds up.</strong> Four wins in four runs count the same as four seasons in one very long run.</li>
+<li><strong>Straight away, but not mid-flight.</strong> A new ship is yours the moment the boss falls. You finish the run in the ship you started with.</li>
+<li><strong>Nerf mode opens with the Sovereign,</strong> when all five ships are yours.</li>
+</ul>
+<h2 id="nerf-the-live-patches">Nerf: the live patches</h2>
+<p>Hard's numbers, one perk slot, and rules that change under you while you fly.</p>
+<p>A patch flashes its name for <strong>1 second</strong> as a warning, then it is live and a bar counts it down. The numbers climb through the run: PATCH 1.0.1, PATCH 1.0.2, and so on.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Patch</th>
+<th>Lasts</th>
+<th>What it does</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ENEMIES INVINCIBLE</strong></td>
+<td>2 s</td>
+<td>Enemies turn to steel. Guns, specials and ultimates do no damage at all, and neither does the Genesis attack</td>
+<td>Do not press your ultimate: it would be spent for nothing. Just dodge</td>
+</tr>
+<tr>
+<td><strong>YOUR GUN WAS NERFED</strong></td>
+<td>5 s</td>
+<td>Your gun does half damage. Specials and ultimates are untouched</td>
+<td>A good time for the ultimate</td>
+</tr>
+<tr>
+<td><strong>KILLS AND COINS PAY HALF</strong></td>
+<td>8 s</td>
+<td>Kills and SKR coins give half the activity, and a GEOD gives half a charge. Points are not affected</td>
+<td>Leave the gunship for later if you can</td>
+</tr>
+<tr>
+<td><strong>YOUR PERK IS DISABLED</strong></td>
+<td>6 s</td>
+<td>Your perk stops working. It comes back by itself</td>
+<td>Fly as if you had none. It only turns up while you hold a perk</td>
+</tr>
+<tr>
+<td><strong>HOTFIX · SORRY ABOUT THAT · DOUBLE DAMAGE</strong></td>
+<td>5 s</td>
+<td>Your gun does <strong>double</strong> damage</td>
+<td>Get in front of something big</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>When they come</strong></p>
+<ul>
+<li>The first one of a level comes 8 seconds in.</li>
+<li>After that, one every 10 to 14 seconds, 12 on average. They never overlap.</li>
+<li>Every mini-boss fight and every boss fight gets one early: the warning comes 2 seconds in and the patch goes live at 3.</li>
+<li>A boss entrance wipes the one that was running. So does the end of a level.</li>
+</ul>
+<p><strong>Which one it is</strong></p>
+<ul>
+<li>Never the same one twice in a row.</li>
+<li>About 1 in 7 is the hotfix. The very first patch of a run never is.</li>
+<li>The other four are equally likely, or the other three if you have no perk.</li>
+</ul>
+<p>Check-ins and quest rings always pay in full, whatever the patch says.</p>
+<p><em>Nerf mode is not The Nerf, the <a href="bosses.html">boss</a> of Level 4. They just share a sense of humour.</em></p>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

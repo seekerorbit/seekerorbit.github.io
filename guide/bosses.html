@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosses · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/bosses.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html">Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html" aria-current=page>Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="bosses">Bosses</h1>
+<p>One boss guards the end of every level. None of them is a person, a company or a project. Each one is something that really gets between you and a good season: copies, spam, a missed day, a rule change, a deadline.</p>
+<h2 id="at-a-glance">At a glance</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Boss</th>
+<th>What it stands for</th>
+<th>Health</th>
+<th>Special attack</th>
+<th>Theme music</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="#the-sybil-swarm">The Sybil Swarm</a></td>
+<td>Crowds of copied accounts</td>
+<td>442 (Hard and Nerf: 520)</td>
+<td>Copy Volley</td>
+<td>HUNDRED COPIES</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="#the-spam-lord">The Spam Lord</a></td>
+<td>Fake airdrops and spoofed coins</td>
+<td>728</td>
+<td>Pop-ups, and the Coin Dump</td>
+<td>SPAM FOLDER</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="#the-empty-day">The Empty Day</a></td>
+<td>The day you missed</td>
+<td>936</td>
+<td>Zero Day</td>
+<td>STREAK ZERO</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="#the-nerf">The Nerf</a></td>
+<td>Rules that change overnight</td>
+<td>1,144</td>
+<td>Red Candles</td>
+<td>RED CANDLES</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="#the-snapshot-gatekeeper">The Snapshot Gatekeeper</a></td>
+<td>The snapshot at the end of the season</td>
+<td>1,352</td>
+<td>Snapshot</td>
+<td>CUTOFF TIME</td>
+</tr>
+</tbody>
+</table></div>
+<p>Health is the same on Normal, Hard and Nerf. Season 2 and later add more, see <a href="levels.html#after-level-5">Levels</a>.</p>
+<h2 id="how-every-boss-fight-goes">How every boss fight goes</h2>
+<ol>
+<li><strong>The entrance, 4 seconds.</strong> The field is swept clean and a red <strong>WARNING</strong> banner names what is coming. You cannot steer, you cannot be hit, and your activity holds still. From Level 4 on Normal, from Level 2 on Hard and Nerf, and everywhere from Season 2, the boss gets its first shot away just before you have control again, so be ready to move.</li>
+<li><strong>The fight.</strong> The boss parks on the far right and swings up and down, 8.6 units each way, once every 14 seconds. You cannot fly far enough to bump into it. There is no time limit, but your activity drains as always.</li>
+<li><strong>Its gun and its special attack</strong> run side by side. The first special comes 4 seconds into the fight, and the game prints its name on the screen each time.</li>
+<li><strong>Half health.</strong> Below half, the gun changes to something nastier and the special comes more often.</li>
+<li><strong>The fall.</strong> See <a href="#what-you-get-for-beating-one">what you get</a>.</li>
+</ol>
+<p>On Hard and Nerf a boss shoots about 15% more often and its shots are 10% faster. Its special attacks come at the same times in every mode. On Nerf, expect one <a href="modes.html">live patch</a> in every boss fight, starting about 2 seconds in.</p>
+<h3 id="the-guns-side-by-side">The guns side by side</h3>
+<p>Seconds between volleys and shot speed are Normal / Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Boss</th>
+<th>Above half health</th>
+<th>Every</th>
+<th>Speed</th>
+<th>Below half health</th>
+<th>Every</th>
+<th>Speed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Sybil Swarm</td>
+<td>Aimed fan of 5</td>
+<td>1.8 / 1.6 s</td>
+<td>11 / 12.1</td>
+<td>Turning ring of 10</td>
+<td>1.1 / 1.0 s</td>
+<td>8 / 8.8</td>
+</tr>
+<tr>
+<td>The Spam Lord</td>
+<td>2 aimed shots, left and right pod by turns</td>
+<td>1.2 / 1.0 s</td>
+<td>9 / 9.9</td>
+<td>7 loose shots at mixed speeds</td>
+<td>1.2 / 1.0 s</td>
+<td>6.5–10 / 7.2–11</td>
+</tr>
+<tr>
+<td>The Empty Day</td>
+<td>5 shots in a V</td>
+<td>1.8 / 1.6 s</td>
+<td>10 / 11</td>
+<td>1 aimed shot from each wing</td>
+<td>0.7 / 0.6 s</td>
+<td>8 / 8.8</td>
+</tr>
+<tr>
+<td>The Nerf</td>
+<td>Aimed fan of 5</td>
+<td>1.3 / 1.2 s</td>
+<td>11 / 12.1</td>
+<td>Turning ring of 10</td>
+<td>0.8 / 0.7 s</td>
+<td>8 / 8.8</td>
+</tr>
+<tr>
+<td>The Snapshot Gatekeeper</td>
+<td>2 aimed shots side by side, turrets by turns</td>
+<td>0.75 / 0.65 s</td>
+<td>12 / 13.2</td>
+<td>Six-armed spiral</td>
+<td>0.43 / 0.37 s</td>
+<td>8 / 8.8</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-specials-side-by-side">The specials side by side</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Boss</th>
+<th>Special</th>
+<th>How often, above / below half</th>
+<th>Your warning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The Sybil Swarm</td>
+<td>Copy Volley</td>
+<td>10 / 8 s</td>
+<td>1 second, with a flash at the end</td>
+</tr>
+<tr>
+<td>The Spam Lord</td>
+<td>Pop-ups</td>
+<td>10 / 8 s</td>
+<td>1.2 seconds, boxes drawn on the field</td>
+</tr>
+<tr>
+<td>The Spam Lord</td>
+<td>Coin Dump</td>
+<td>About 10 / 7.5 s</td>
+<td>0.6 seconds, bay doors opening</td>
+</tr>
+<tr>
+<td>The Empty Day</td>
+<td>Zero Day</td>
+<td>9 / 7.5 s</td>
+<td>1 second, the ring hangs still</td>
+</tr>
+<tr>
+<td>The Nerf</td>
+<td>Red Candles</td>
+<td>7 / 5.5 s</td>
+<td>1 second, dotted lines</td>
+</tr>
+<tr>
+<td>The Snapshot Gatekeeper</td>
+<td>Snapshot</td>
+<td>11 / 9 s</td>
+<td>1.7 / 1.5 seconds, a frame on the field</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="the-sybil-swarm">The Sybil Swarm</h2>
+<p><img loading="lazy" alt="The Sybil Swarm" src="img/boss-1.png" /></p>
+<p><strong>Level 1 · 442 health on Normal, 520 on Hard and Nerf.</strong> A purple hub inside a gold ring, with six pods turning round it and a mint glow in the middle.</p>
+<p><strong>What it stands for.</strong> A sybil is one person pretending to be a crowd. This one runs copies that all do the same little tasks, until nobody can tell your honest day from a fake one.</p>
+<p><strong>Its gun.</strong> A fan of five: one straight at you and two on each side, about 10 degrees apart. At speed 11 there is room between them from the left of the screen. Below half health it stops aiming and sends out a ring of ten, which turns a little with every volley.</p>
+<h3 id="special-copy-volley">Special: Copy Volley</h3>
+<p><img loading="lazy" alt="The Sybil Swarm's special attack" src="img/boss-1-attack.png" /></p>
+<p>"COPY VOLLEY · THEY ALL FIRE AT ONCE"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>Three copies of the boss appear in other lanes. Four when it is below half health. The boss's own gun goes quiet</td>
+</tr>
+<tr>
+<td>0.65 s</td>
+<td>The copies start to flash</td>
+</tr>
+<tr>
+<td>1 s</td>
+<td>Each copy fires an aimed fan of three at speed 10 (11 on Hard), then vanishes</td>
+</tr>
+<tr>
+<td>About 2.5 s</td>
+<td>The boss's own gun starts again (2.2 on Hard)</td>
+</tr>
+</tbody>
+</table></div>
+<p>These copies cannot be shot, so do not waste the second trying. All the fans are aimed at where you are when they fire. Let them commit, then move.</p>
+<h3 id="the-split">The split</h3>
+<p>At two thirds of its health, and again at one third, the game says "THE SWARM SPLITS · FIND THE REAL ONE" and two <a href="enemies.html#clone">clones</a> break off. These ones do have health, 25 on Normal and 32 on Hard, and they keep shooting. The real boss is always the one in the middle that the others circle.</p>
+<p><strong>Safe spots.</strong> None that last. The far left gives you the most room between the shots of a fan. During the ring, slip between two shots rather than running from all ten.</p>
+<p><strong>What helps.</strong> The Prospector's lance goes through a clone and still hits the boss. The Vanguard's WAVE hits everyone at once if you fly close enough. The Scout's ROLL is always ready again by the next Copy Volley.</p>
+<p><strong>On the card when it falls:</strong> "HID BEHIND A HUNDRED COPIES".</p>
+<p><strong>Theme: HUNDRED COPIES.</strong> Dark synthwave. One short phrase, copied over and over. Of course.</p>
+<hr />
+<h2 id="the-spam-lord">The Spam Lord</h2>
+<p><img loading="lazy" alt="The Spam Lord" src="img/boss-2.png" /></p>
+<p><strong>Level 2 · 728 health.</strong> A big magenta coin hauler with gold trim, a pod on each side, cyan lights, and bay doors you will learn to dislike.</p>
+<p><strong>What it stands for.</strong> The feed full of airdrops that never were, and coins whose names are almost right.</p>
+<p><strong>Its gun.</strong> The side pods take turns, two aimed shots each time. Below half health the bay spills seven loose shots your way instead, some fast and some slow, so they do not arrive together. The active and quiet days of <a href="levels.html#level-2--daily-use">Level 2</a> carry on during the fight.</p>
+<h3 id="special-pop-ups">Special: Pop-ups</h3>
+<p><img loading="lazy" alt="The Spam Lord's special attack" src="img/boss-2-attack.png" /></p>
+<p>"POP-UPS · GET OUT OF THE BOXES"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>Three boxes are drawn on the field, four when it is below half health. One is always right on top of you. The boss's gun goes quiet</td>
+</tr>
+<tr>
+<td>1.2 s</td>
+<td>They open. Anything inside a box is hit</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each box is 10 units wide and 8 tall, so up or down is the short way out. There is always a lane between them.</p>
+<h3 id="special-coin-dump">Special: Coin Dump</h3>
+<p>"COIN DUMP · FIND THE GAP"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>The bay doors open</td>
+</tr>
+<tr>
+<td>0.6 s</td>
+<td>Coins start to pour out: 16, or 18 when it is below half health</td>
+</tr>
+<tr>
+<td>1.8 s</td>
+<td>The last one is out. They slide into lanes across the whole height of the field and drift toward you at 7 to 9 units a second</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first dump comes 6 seconds into the fight. While the boss is healthy the next ones wait politely for the pop-ups to finish, so they land about every 10 seconds. Below half health it is every 7.5. The boss's gun is quiet for about two seconds after each one starts.</p>
+<ul>
+<li><strong>The gap.</strong> One opening is always left in the pile, 10 to 12 units wide. That is about a third of the field.</li>
+<li><strong>The made-up coins:</strong> 1000X, FREE?, LEGIT!, N0-RUG, TRUST ME, HURRY, OOPS and L0L. Touch one and it costs 3 activity and bursts into 12 shots. For one second after that the rest only pop. Two of your shots pop one for 100 points.</li>
+<li><strong>The spoofed coins.</strong> Two come with every dump: copies of real coins with the name spelled wrong, S0L, SKRR, GE0D or U$DC. They wobble, and they drift toward your lane. Touch one and you lose 3 activity: "SPOOFED AIRDROP! FAKE COIN · -3". Five of your shots expose it for 500 points.</li>
+<li><strong>Followers.</strong> About two dumps in five bring four <a href="enemies.html#drone">drones</a> along.</li>
+</ul>
+<p>The points are before your chain. There is more on telling coins apart in <a href="coins-and-power-ups.html#fakes-and-traps">Coins and Power-ups</a>.</p>
+<p><strong>Safe spots.</strong> The gap. If you cannot reach it, shoot your own hole: two hits a coin is not much.</p>
+<p><strong>What helps.</strong> Wide guns like the Vanguard's pop several coins at a time. The Sovereign's STAKE makes even a spoofed coin harmless, and it is the only thing that does. A ROLL or a BARRIER gets you through the made-up ones.</p>
+<p><strong>On the card when it falls:</strong> "FLOODED THE FEED WITH FAKES".</p>
+<p><strong>Theme: SPAM FOLDER.</strong> Cheeky house, with a tune that will not stop pinging.</p>
+<hr />
+<h2 id="the-empty-day">The Empty Day</h2>
+<p><img loading="lazy" alt="The Empty Day" src="img/boss-3.png" /></p>
+<p><strong>Level 3 · 936 health.</strong> A black flying wing with gold edges, hard to see against the dark. That is rather the point.</p>
+<p><strong>What it stands for.</strong> The one day you forgot. It does nothing, says nothing, and takes your whole streak with it.</p>
+<p><strong>Its gun.</strong> Five shots in a V, the shape of its own wings, pointed at you. The V opens a little as it flies, so slip between two of them. Below half health it splits down the middle, shows a red core, and both wings aim at you with one shot each. Their lines cross where you are, every 0.7 seconds.</p>
+<h3 id="special-zero-day">Special: Zero Day</h3>
+<p><img loading="lazy" alt="The Empty Day's special attack" src="img/boss-3-attack.png" /></p>
+<p>"ZERO DAY · SLIP OUT THROUGH THE GAP"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>Every enemy shot on the field disappears. A big zero of grey shots appears round you: 17 of them, 18 when it is below half health, 11 units away</td>
+</tr>
+<tr>
+<td>1 s</td>
+<td>It closes in at speed 6.5 (7.15 on Hard)</td>
+</tr>
+<tr>
+<td>2.7 s (2.5 on Hard)</td>
+<td>It closes in the middle, and its shots fly on for another 4 units</td>
+</tr>
+<tr>
+<td>3.3 s</td>
+<td>It is gone (3.1 on Hard)</td>
+</tr>
+</tbody>
+</table></div>
+<p>One part of the zero is open: about a quarter of the circle, facing toward the middle of the field. The boss keeps shooting all the while.</p>
+<p><strong>Safe spot.</strong> Outside, through the opening. You have a whole second before anything moves, so look first, then go, and go at least half of the way to where the ring was. Doing nothing is not an answer: the shots meet in the middle and pass through it.</p>
+<p><strong>What helps.</strong> A BARRIER swallows the ring whole. A ROLL goes straight through it if you wait until it is nearly on you. The Sovereign's STAKE catches it and sends some of it back.</p>
+<p><strong>On the card when it falls:</strong> "LEFT YOUR STREAK ON ZERO".</p>
+<p><strong>Theme: STREAK ZERO.</strong> Slow and heavy, long notes over a half-empty beat.</p>
+<hr />
+<h2 id="the-nerf">The Nerf</h2>
+<p><img loading="lazy" alt="The Nerf" src="img/boss-4.png" /></p>
+<p><strong>Level 4 · 1,144 health.</strong> A red and gold flying carpet with a throne on it. It is comfortable up there. It has read the new rules, because it wrote them last night.</p>
+<p><strong>What it stands for.</strong> The morning you wake up and everything you did yesterday counts for less.</p>
+<p><strong>Its gun.</strong> The same two as The Sybil Swarm, only faster: a fan of five every 1.3 seconds, then a turning ring of ten every 0.8 seconds below half health. If you learned Level 1 properly, this is where it pays.</p>
+<h3 id="special-red-candles">Special: Red Candles</h3>
+<p><img loading="lazy" alt="The Nerf's special attack" src="img/boss-4-attack.png" /></p>
+<p>"RED CANDLES · CLEAR THE LINES"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>Dotted lines flash from top to bottom: four of them, five when it is below half health. One is always over you</td>
+</tr>
+<tr>
+<td>1 s</td>
+<td>Red candles start to fall down each line, three to a line, 0.3 seconds apart, at speed 15 (16.5 on Hard)</td>
+</tr>
+<tr>
+<td>About 2.3 s</td>
+<td>The first ones pass the middle of the field</td>
+</tr>
+<tr>
+<td>About 4.3 s</td>
+<td>The last ones are gone (4.1 on Hard)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The boss's gun does not stop for this. The lines are at least 6 units apart, so there is always room between two.</p>
+<p><strong>Safe spots.</strong> Between two lines. Move left or right, not up or down. If you stay low you get a little more time before the candles reach you.</p>
+<p><strong>What helps.</strong> This boss fills the screen, so anything that clears shots is worth more here than plain damage: SWARM, WAVE, CLAIM, a BARRIER. The Sovereign's STAKE enjoys the candles.</p>
+<p><strong>On the card when it falls:</strong> "CHANGED THE RULES OVERNIGHT".</p>
+<p><strong>Theme: RED CANDLES.</strong> Trance turned upside down. Everything that climbed in the level's song now falls.</p>
+<p><em>Not to be confused with <a href="modes.html">Nerf mode</a>, which you open later and which is a whole other morning.</em></p>
+<hr />
+<h2 id="the-snapshot-gatekeeper">The Snapshot Gatekeeper</h2>
+<p><img loading="lazy" alt="The Snapshot Gatekeeper" src="img/boss-5.png" /></p>
+<p><strong>Level 5 · 1,352 health.</strong> A steel and gold battleship built round one enormous orange camera lens, with a turret on each side.</p>
+<p><strong>What it stands for.</strong> The season snapshot itself. One click decides what counted, and you had better be in the picture.</p>
+<p><strong>Its gun.</strong> The turrets take turns, two aimed shots side by side, every three quarters of a second, at speed 12. Keep moving in one direction and they keep landing behind you. Below half health it changes to a spiral with six arms, a new set every 0.4 seconds. The arms are 60 degrees apart and turn clockwise, so on your side of the screen they sweep upward. Drift up with them, in the space between two arms.</p>
+<h3 id="special-snapshot">Special: Snapshot</h3>
+<p><img loading="lazy" alt="The Snapshot Gatekeeper's special attack" src="img/boss-5-attack.png" /></p>
+<p>"SNAPSHOT · GET INTO THE FRAME"</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 s</td>
+<td>Every enemy shot on the field disappears and a camera frame appears, 12 units wide and 10 tall. Below half health it is 10 by 8</td>
+</tr>
+<tr>
+<td>1.7 s</td>
+<td>The flash. Everyone <strong>outside</strong> the frame is hit. Below half health it comes after 1.5 seconds</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every other boss draws a shape to get out of. This is the one you must get <strong>into</strong>. The frame never starts on top of you. Usually its edge is 6 or 7 units away, and never more than 13, so even the slowest ship makes it if you go at once. The gun does not stop, but the field has just been wiped, so the way is mostly clear.</p>
+<p><strong>Safe spots.</strong> Inside the frame when it flashes. The rest of the time, between two arms of the spiral.</p>
+<p><img loading="lazy" alt="The last quest ring, in the middle of the fight" src="img/last-ring.png" /></p>
+<p><strong>The last ring.</strong> The eighth <a href="levels.html#level-5--season-snapshot">quest ring</a>, CHECK OUT, comes in this fight, about 17 seconds in. It sets out just after a snapshot, so you are never asked to be in the frame and in the ring at once. It comes only once. When it has come and gone, six rings or more turn your ultimate into the Genesis attack then and there.</p>
+<p><strong>What helps.</strong> That <strong>Genesis attack</strong>. With all eight rings it takes 300 off in one go, more than a fifth of the boss, clears the screen and boosts your guns for 10 seconds. With seven it takes 200, with six 120. If you cannot reach the frame in time, a ROLL, a BARRIER or a STAKE timed for the flash gets you through.</p>
+<p><strong>On the card when it falls:</strong> "LEVEL 5 REACHED · SEASON SNAPSHOT", and under it "GUARDED THE SEASON SNAPSHOT".</p>
+<p><strong>Theme: CUTOFF TIME.</strong> Techno against the clock, tick-tock included.</p>
+<hr />
+<h2 id="what-you-get-for-beating-one">What you get for beating one</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activity</td>
+<td>+20, then topped up to 60 if you are below it</td>
+<td>+20 (+8 if you hold more than 70), then topped up to 70</td>
+</tr>
+<tr>
+<td>Score, before your chain</td>
+<td>10,000</td>
+<td>15,000</td>
+</tr>
+<tr>
+<td>Coins</td>
+<td>GEOD, USDC and SKR</td>
+<td>SOL, GEOD and SKR</td>
+</tr>
+<tr>
+<td>Ultimate</td>
+<td>A fifth of a full charge</td>
+<td>The same</td>
+</tr>
+</tbody>
+</table></div>
+<p>Then, in this order: the coins the boss drops fly to your ship so none are missed (2.6 seconds), the <a href="perks-and-routes.html#routes">route</a> cards come up, and only when you have picked one does the ship ease into the 6-second warp to the next planet.</p>
+<p><strong>Beating The Snapshot Gatekeeper</strong> also opens the next <a href="ships.html">ship</a> in line: Prospector, then Vanguard, then Luminary. The Sovereign comes last and wants a win on Hard. When all five are open, so is Nerf mode. Beat the Gatekeeper there and the game has only this to say: "YOU BEAT NERF MODE · WE WILL PATCH THAT".</p>
+<h2 id="which-ultimate-does-what-to-a-boss">Which ultimate does what to a boss</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Ultimate</th>
+<th>Ship</th>
+<th>Damage to a boss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Genesis</td>
+<td>Any, with the token aboard</td>
+<td>300 with all eight rings, 200 with seven, 120 with six</td>
+</tr>
+<tr>
+<td>DAWN</td>
+<td>Luminary</td>
+<td>140</td>
+</tr>
+<tr>
+<td>RAIL</td>
+<td>Prospector</td>
+<td>77, if you stay in its lane</td>
+</tr>
+<tr>
+<td>WAVE</td>
+<td>Vanguard</td>
+<td>70, but it only reaches 34 units, so fly forward first</td>
+</tr>
+<tr>
+<td>SWARM</td>
+<td>Scout</td>
+<td>Up to 63</td>
+</tr>
+<tr>
+<td>CLAIM</td>
+<td>Sovereign</td>
+<td>32 to 64, more when the screen is full of shots</td>
+</tr>
+</tbody>
+</table></div>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

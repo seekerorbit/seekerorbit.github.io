@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coins and Power-ups · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/coins-and-power-ups.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html" aria-current=page>Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html">Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="coins-and-power-ups">Coins and Power-ups</h1>
+<p>Every pickup is a spinning coin with its name floating over it. There are four good ones and a whole pile of bad ones.</p>
+<p>They are game pickups and nothing more. No real token is ever given, spent or moved by picking one up.</p>
+<h2 id="the-four-good-coins">The four good coins</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Coin</th>
+<th>On screen</th>
+<th>What it does</th>
+<th>Wasted when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img loading="lazy" alt="SOL" src="img/coin-power.png" /></td>
+<td><strong>SOL</strong></td>
+<td>POWER UP</td>
+<td>Gun level +1, up to level 4. You keep it until a hit takes a level away</td>
+<td>Your gun is already at level 4</td>
+</tr>
+<tr>
+<td><img loading="lazy" alt="SKR" src="img/coin-time.png" /></td>
+<td><strong>SKR</strong></td>
+<td>ACTIVITY BOOST</td>
+<td><strong>+4 activity</strong> on Normal, <strong>+3</strong> on Hard and Nerf</td>
+<td>Never</td>
+</tr>
+<tr>
+<td><img loading="lazy" alt="USDC" src="img/coin-shield.png" /></td>
+<td><strong>USDC</strong></td>
+<td>SHIELD</td>
+<td>Absorbs one hit. It lasts until something hits you</td>
+<td>You already have a shield: they do not stack</td>
+</tr>
+<tr>
+<td><img loading="lazy" alt="GEOD" src="img/coin-bomb.png" /></td>
+<td><strong>GEOD</strong></td>
+<td>FULL CHARGE</td>
+<td>Fills your ultimate and makes your special ready at once</td>
+<td>Both are ready already</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What a shield saves.</strong> A blocked hit costs no activity, no gun level and no score multiplier, and you get 1 second of safety after it. The one thing it does not stop is a fake coin.</p>
+<p><strong>Picking them up.</strong> Coins drift towards your side of the screen. Real ones fly to you once you are within 4 units, or 14 with the Seeker Magnet <a href="perks-and-routes.html">perk</a>. If a coin leaves the left edge, it is gone.</p>
+<p><strong>When a boss falls,</strong> every real coin still on the field flies to you by itself. You do not have to chase them.</p>
+<h2 id="where-they-come-from">Where they come from</h2>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gunship</td>
+<td>SOL from every second one</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td><a href="mini-bosses.html">Mini-boss</a></td>
+<td>SOL</td>
+<td>SOL</td>
+</tr>
+<tr>
+<td>Boss</td>
+<td>GEOD, USDC and SKR</td>
+<td>SOL, GEOD and SKR</td>
+</tr>
+<tr>
+<td><a href="enemies.html#airdrop">Airdrop</a> on a roof</td>
+<td>SKR, one in every Rooftops wave</td>
+<td>SKR. One a level, right after the mini-boss</td>
+</tr>
+<tr>
+<td>Rock</td>
+<td>SKR, 1 time in 10</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Every 18th kill</td>
+<td>SKR</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Every 4th wave</td>
+<td>The last enemy in it carries an SKR</td>
+<td>Nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p>On Hard and Nerf the waves drop nothing at all, no boss carries a USDC, and there is one airdrop a level. What is left is worth knowing, because these sources work the same in <strong>every</strong> mode:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A quiet day on <a href="levels.html">Level 2</a></td>
+<td>An SKR floats in after a couple of seconds, then another every 3.8 seconds until the day turns</td>
+</tr>
+<tr>
+<td><strong>Airdrop</strong> perk</td>
+<td>One coin every 15 seconds</td>
+</tr>
+<tr>
+<td><strong>Airdrop Season</strong> route</td>
+<td>1 kill in 10 drops a coin (mini-bosses and bosses not counted)</td>
+</tr>
+<tr>
+<td><strong>Whale Waters</strong> route</td>
+<td>Every gunship drops a SOL until your gun is at level 4. After that it is an SKR, though on Normal every second gunship still brings a SOL</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Airdrop perk and the Airdrop Season route pick at random: 40% SKR, and 20% each for SOL, USDC and GEOD.</p>
+<p>You can also get a shield without a coin: the Streak Shield perk gives one on every level, and a 7-day streak on <a href="levels.html">Level 4</a> earns one too.</p>
+<h2 id="fakes-and-traps">Fakes and traps</h2>
+<p><img loading="lazy" alt="Fake coin" src="img/coin-honeypot.png" /></p>
+<p>All of these come from the <strong>Spam Lord</strong>, the boss of <a href="bosses.html">Level 2</a>. They burst when it falls.</p>
+<h3 id="spoofed-coins">Spoofed coins</h3>
+<p><code>S0L</code> · <code>SKRR</code> · <code>GE0D</code> · <code>U$DC</code></p>
+<p>They look like the real thing, but the name is spelled wrong, they wobble, and they spin a little too fast. The other giveaway: a real coin waits until you are close, while a fake one drifts into your lane on purpose.</p>
+<ul>
+<li><strong>Touch one:</strong> you lose <strong>3 activity</strong>, and it bursts into a ring of 12 shots. The ring flies outward, away from you, so stay where you are for a moment.</li>
+<li><strong>Shoot one:</strong> five shots pop it for <strong>500 points</strong>, times your multiplier.</li>
+<li><strong>Nothing hides you from it</strong> except the Sovereign's STAKE. It bites through a shield, a roll and a barrier.</li>
+</ul>
+<h3 id="made-up-coins">Made-up coins</h3>
+<p><img loading="lazy" alt="Made-up coins" src="img/coin-junk.png" /></p>
+<p><code>1000X</code> · <code>FREE?</code> · <code>LEGIT!</code> · <code>N0-RUG</code> · <code>TRUST ME</code> · <code>HURRY</code> · <code>OOPS</code> · <code>L0L</code></p>
+<p>Coins nobody ever listed, in odd shapes and clashing colours. The Spam Lord opens its bay doors and pours out 16 at a time, or 18 once it is below half health, spread across the whole field with one gap.</p>
+<ul>
+<li><strong>Touch one:</strong> 3 activity and the same ring of shots. For 1 second after that the rest of the pile only pops, so one pile bites once.</li>
+<li><strong>Shoot one:</strong> two shots pop it for <strong>100 points</strong>, times your multiplier.</li>
+<li>They do not chase you. Find the gap, or go through on a roll: anything that makes you untouchable gets you past them.</li>
+</ul>
+<h2 id="the-genesis-token">The Genesis Token</h2>
+<p><img loading="lazy" alt="Genesis Token" src="img/coin-genesis.png" /></p>
+<p>This is not a coin and nothing drops it. You earn it, on <a href="levels.html">Level 5</a>.</p>
+<h3 id="how-to-earn-it">How to earn it</h3>
+<p>Eight quest rings float in during Level 5: CHECK IN, SWAP, STAKE, OPEN AN APP, SIGN IN, VOTE, CLAIM, CHECK OUT. Four come before the mini-boss, one during it, two on the way to the boss, and the last one in the middle of the boss fight. <strong>There are no second chances:</strong> each ring passes once. <a href="levels.html#level-5--season-snapshot">When each one comes</a>.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ring size, from the middle to the edge</td>
+<td>3.6 units</td>
+<td>3.1 units</td>
+</tr>
+<tr>
+<td>Each ring pays</td>
+<td>+1 activity and 500 points</td>
+<td>+1 activity and 750 points</td>
+</tr>
+<tr>
+<td>All 8 caught</td>
+<td>The full token, a full ultimate and 5,000 points</td>
+<td>The same, and 7,500 points</td>
+</tr>
+<tr>
+<td>7 caught</td>
+<td>A weaker token, a full ultimate and 2,500 points</td>
+<td>The same, and 3,750 points</td>
+</tr>
+<tr>
+<td>6 caught</td>
+<td>The weakest token, a full ultimate and 1,000 points</td>
+<td>The same, and 1,500 points</td>
+</tr>
+<tr>
+<td>5 or fewer</td>
+<td>No token</td>
+<td>No token</td>
+</tr>
+</tbody>
+</table></div>
+<p>You get it the moment the eighth ring has come and gone, in the middle of the boss fight. If the boss falls before that, there is no token. Skipping the rings costs nothing.</p>
+<h3 id="what-it-does-aboard">What it does aboard</h3>
+<p>Your ultimate button shows the token instead of a word, and four sparks circle your ship. There is no extra button to learn: the next ultimate you use is the <strong>Genesis</strong> one, whatever ship you fly, and after that the button is your ship's own again. You keep the token until you use it, into the next level and the next season too. You can only carry one, and a full one is never swapped for a weaker one.</p>
+<p><img loading="lazy" alt="The Genesis Token on the ultimate button" src="img/genesis-ready.png" /></p>
+<h3 id="the-attack">The attack</h3>
+<p>The token flies out ahead of the ship for half a second, then bursts into rings that sweep outward for 1.1 seconds. How strong it is depends on the rings you caught.</p>
+<p><img loading="lazy" alt="The Genesis attack" src="img/genesis-burst.png" /></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>All 8 rings</th>
+<th>7 rings</th>
+<th>6 rings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mini-bosses and bosses</td>
+<td><strong>300</strong> damage, more than twice the best ordinary ultimate</td>
+<td>200</td>
+<td>120</td>
+</tr>
+<tr>
+<td>Normal enemies</td>
+<td>60 each. That is enough for everything but a late gunship</td>
+<td>40 each</td>
+<td>25 each</td>
+</tr>
+<tr>
+<td>How far the blast goes</td>
+<td>The whole screen</td>
+<td>40 units</td>
+<td>30 units</td>
+</tr>
+<tr>
+<td>Enemy shots</td>
+<td>All erased</td>
+<td>Erased inside the blast</td>
+<td>Erased inside the blast</td>
+</tr>
+<tr>
+<td>Your ship</td>
+<td>Untouchable for the full 1.6 seconds</td>
+<td>The same</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>You also get</td>
+<td>A shield, <strong>+5 activity</strong> and the <strong>Genesis Boost</strong></td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-genesis-boost">The Genesis Boost</h3>
+<p><img loading="lazy" alt="The Genesis Boost: gold ring, full guns" src="img/genesis-boost.png" /></p>
+<p>Only for all eight rings. For <strong>10 seconds</strong> your guns fire as at level 4, whatever level they are, and about 40% faster. A gold ring circles your ship, the PWR blocks turn gold and a bar under your activity counts it down. The ring blinks for the last two seconds. A hit still costs you a gun level, but you only notice when the boost is over.</p>
+<p>It works once. It takes the place of your ship's own ultimate that time, so do not press it at a stray drone. The boss of Level 5 is right there.</p>
+<h3 id="it-cannot-be-bought">It cannot be bought</h3>
+<p>The only way to get this token is to fly through the rings. If you connect a wallet that holds a real Seeker Genesis Token, your ships wear their <a href="ships.html#ranks-and-paint">Genesis paint</a>. That is all it does: it never puts the token aboard, and it never changes damage, activity or score.</p>
+<h2 id="tips">Tips</h2>
+<ul>
+<li>With your gun at level 4, let the SOL go and chase the SKR.</li>
+<li>Already shielded? A second USDC does nothing, so go for something else.</li>
+<li>A GEOD is worth most just after you have used your ultimate. Fire first, then grab.</li>
+<li>On Hard, look after your gun level. There are two SOL a level, one from the mini-boss and one from the boss, and every hit costs you one.</li>
+</ul>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Play · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/how-to-play.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html" aria-current=page>How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html">Levels</a><a href="enemies.html">Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="how-to-play">How to Play</h1>
+<h2 id="the-goal">The goal</h2>
+<p>Climb from Level 1 to Level 5 and beat the boss at the top. Each time you do, the next <a href="ships.html">ship</a> opens, and the run flies straight on into a new season: the same five levels, tougher. There is no last level. You fly until your activity runs out.</p>
+<p>Every level has the same shape:</p>
+<ol>
+<li><strong>Waves</strong> of <a href="enemies.html">small enemies</a>. Level 2, Level 4 and Level 5 add something of their own, further down this page.</li>
+<li>A <strong><a href="mini-bosses.html">mini-boss</a></strong>, 45 seconds into Level 1 and 55 seconds into every later level. It stays until you beat it. Then you pick a <a href="perks-and-routes.html#perks">perk</a>.</li>
+<li>More waves, for at least another 16 seconds.</li>
+<li>The <strong><a href="bosses.html">boss</a></strong>. Beat it, pick a <a href="perks-and-routes.html#routes">route</a>, and on you go.</li>
+</ol>
+<p>Your ship fires by itself. Your job is to be in the right place.</p>
+<h2 id="activity-your-life-bar">ACTIVITY: your life bar</h2>
+<p>The big number at the top of the screen is your ACTIVITY. It is your health and your clock at the same time. You start with <strong>60</strong> (70 on Hard and Nerf) and it drains by <strong>1 every second</strong>. At zero the run is over: DEMOTED.</p>
+<p>Left alone, 60 lasts exactly one minute. You stay up by destroying things.</p>
+<p>The number turns amber below 15 and flashes red below 8. The small chart under your score shows the last 12 seconds.</p>
+<h3 id="what-takes-it-away">What takes it away</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Normal</th>
+<th>Hard and Nerf</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every second</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>A hit, with a standard ship</td>
+<td>5</td>
+<td>6</td>
+</tr>
+<tr>
+<td>The 2 seconds after a hit: INACTIVE</td>
+<td>Drains 2.2 times as fast, about 2.4 extra</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>A fake coin</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>A quiet day on Level 2</td>
+<td>Drains 2.1 times as fast</td>
+<td>The same</td>
+</tr>
+<tr>
+<td>The Quiet Stretch route</td>
+<td>Drains 1.2 times as fast</td>
+<td>The same</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="ships.html">Tougher and lighter ships</a> pay less or more for a hit. A hit also takes one gun level and resets your score multiplier. After it, your ship blinks for 1.6 seconds and nothing can hit it again.</p>
+<h3 id="what-adds-to-it">What adds to it</h3>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Activity</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rock</td>
+<td>0.4</td>
+<td>50</td>
+</tr>
+<tr>
+<td>Clone of the first boss</td>
+<td>0.5</td>
+<td>400</td>
+</tr>
+<tr>
+<td>Drone</td>
+<td>0.8</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Dart</td>
+<td>1</td>
+<td>150</td>
+</tr>
+<tr>
+<td>Sniper bot</td>
+<td>1</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Turret</td>
+<td>1.5</td>
+<td>300</td>
+</tr>
+<tr>
+<td>Airdrop on a roof</td>
+<td>3</td>
+<td>500</td>
+</tr>
+<tr>
+<td>Gunship</td>
+<td>4</td>
+<td>800</td>
+</tr>
+<tr>
+<td>Mini-boss</td>
+<td>10</td>
+<td>3,000</td>
+</tr>
+<tr>
+<td>Boss</td>
+<td>20</td>
+<td>10,000</td>
+</tr>
+<tr>
+<td>SKR coin</td>
+<td>4 (3 on Hard and Nerf)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Check-in, on Level 4</td>
+<td>3 (2 on Hard and Nerf)</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Quest ring, on Level 5</td>
+<td>1</td>
+<td>500</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>After a boss</strong> you are topped back up to 60 (70 on Hard and Nerf) if you have less. If you have more, you keep it.</li>
+<li><strong>On Hard and Nerf</strong> kills and check-ins pay only 40% while you hold more than 70. You cannot save up your way out of trouble.</li>
+<li>The Sovereign earns 15% more from every kill.</li>
+</ul>
+<h3 id="when-it-stops">When it stops</h3>
+<p>Nothing drains while you pick a card, while the menu is open, during a boss's entrance, or on the way to the next level.</p>
+<h2 id="score-and-multiplier">Score and multiplier</h2>
+<p>Points for a kill = the number in the table × your multiplier × the mode × the route.</p>
+<ul>
+<li><strong>Multiplier.</strong> Every 4 kills in a row add 1. Four kills make X2, eight make X3, and 60 kills reach the top: <strong>X16</strong>.</li>
+<li><strong>It never times out.</strong> Take as long as you like between kills, and let enemies slip past if you must. Only a hit that lands sends it back to X1. A hit your shield absorbs does not.</li>
+<li><strong>Mode.</strong> Hard and Nerf pay 1.5 times as much.</li>
+<li><strong>Route.</strong> Power User Route × 2, Quiet Stretch × 1.5, Steady Check-in × 0.8.</li>
+</ul>
+<p>So a boss at X16, on Hard, on the Power User Route is worth 480,000 points instead of 10,000.</p>
+<p>Popping a fake coin (500) or a made-up one (100) counts with the multiplier too. Check-ins and quest rings do not use the multiplier, only the mode and the route.</p>
+<p>Your best score is kept for each mode separately.</p>
+<h2 id="active-and-quiet-days-level-2">Active and quiet days: Level 2</h2>
+<p>On Level 2 the days go up and down. The game tells you which one you are in, and the edges of the screen glow green or red.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Active day</th>
+<th>Quiet day</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Drain</strong></td>
+<td>× 0.55, about half</td>
+<td>× 2.1, about double</td>
+</tr>
+<tr>
+<td><strong>Kills</strong></td>
+<td>Pay 1.5 times the activity</td>
+<td>Pay as usual</td>
+</tr>
+<tr>
+<td><strong>Also</strong></td>
+<td>Waves come 25% sooner, and the station scrolls faster</td>
+<td>Enemies fire 10% faster, and the station scrolls slower</td>
+</tr>
+<tr>
+<td><strong>What to do</strong></td>
+<td>Shoot everything</td>
+<td>Grab the SKR</td>
+</tr>
+</tbody>
+</table></div>
+<p>On a quiet day an SKR floats in after about 2 seconds and then every 3.8 seconds. Catch them and the day costs you very little.</p>
+<p>A day lasts about 6 seconds, never more than 9, and there are steady stretches in between. Active and quiet days turn up equally often, and they carry on during the fights with the mini-boss and the boss.</p>
+<h2 id="check-ins-and-streaks-level-4">Check-ins and streaks: Level 4</h2>
+<p>A band of dots rolls through Level 4. <strong>Stay on the wave.</strong> It lights up behind you while you ride it.</p>
+<ul>
+<li>Every <strong>4 seconds</strong> on it is a check-in: +3 activity on Normal, +2 on Hard and Nerf.</li>
+<li><strong>7 check-ins</strong> are a streak, and a streak gives you a shield.</li>
+<li>The 4 seconds do not have to be in one go. Hop off to dodge, hop back on, and the count goes on from where it was.</li>
+<li>On Normal the wave is 5.2 units wide, on Hard and Nerf 4.2.</li>
+<li>It leaves before the mini-boss, comes back after it, and is gone when the boss arrives.</li>
+</ul>
+<h2 id="quests-level-5">Quests: Level 5</h2>
+<p>Eight quest rings float in, spread over the whole level: four before the mini-boss, one in the middle of that fight, two on the way to the boss, and the last one in the boss fight. <strong>Each comes only once.</strong> Fly through all eight and your ultimate turns into the <strong>Genesis attack</strong>, right when you need it, with a shield and 10 seconds of boosted guns. Six or seven give you a weaker one without the extras. <a href="levels.html#level-5--season-snapshot">When each ring comes</a> · <a href="coins-and-power-ups.html#the-genesis-token">what the attack does</a>.</p>
+<p>You can ignore the wave and the rings. It costs you nothing.</p>
+<h2 id="controls">Controls</h2>
+<p>Two buttons and one direction. That is all there is.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Touch</th>
+<th>Keyboard and mouse</th>
+<th>Controller</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Fly</strong></td>
+<td>Drag anywhere</td>
+<td>Move the mouse, or arrow keys, or W A S D</td>
+<td>Left stick or d-pad</td>
+</tr>
+<tr>
+<td><strong>Fire</strong></td>
+<td>Automatic</td>
+<td>Automatic</td>
+<td>Automatic</td>
+</tr>
+<tr>
+<td><strong>Special</strong></td>
+<td>The big button, bottom right</td>
+<td>Space or Z, or left click</td>
+<td>A or the right trigger</td>
+</tr>
+<tr>
+<td><strong>Ultimate</strong></td>
+<td>The small button beside it</td>
+<td>X, or right click</td>
+<td>B</td>
+</tr>
+<tr>
+<td><strong>Menu and pause</strong></td>
+<td>MENU, top right</td>
+<td>Click MENU. Esc closes it</td>
+<td>Start or Select</td>
+</tr>
+<tr>
+<td><strong>Sound on and off</strong></td>
+<td>SOUND, top right</td>
+<td>M</td>
+<td>In the menu</td>
+</tr>
+<tr>
+<td><strong>Pick a card</strong></td>
+<td>Tap it</td>
+<td>1 to 4, or left and right, then Enter</td>
+<td>Left and right, then A</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>On the title screen</strong></p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Touch or mouse</th>
+<th>Keyboard</th>
+<th>Controller</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Choose a ship</strong></td>
+<td>Tap it in the list</td>
+<td>Up and down</td>
+<td>Up and down, or the shoulder buttons</td>
+</tr>
+<tr>
+<td><strong>Choose a mode</strong></td>
+<td>Tap its name</td>
+<td>Left and right</td>
+<td>Left and right, or Y</td>
+</tr>
+<tr>
+<td><strong>Start</strong></td>
+<td>FLY</td>
+<td>Enter or Space</td>
+<td>A or Start</td>
+</tr>
+<tr>
+<td><strong>Menu</strong></td>
+<td>MENU</td>
+<td>Click MENU</td>
+<td>Select</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three things worth knowing:</p>
+<ul>
+<li><strong>Your ship follows your drag, not your finger.</strong> Put your thumb down anywhere, out of the way, and move from there. The ship moves a little further than your thumb does.</li>
+<li><strong>You can fly in the left two thirds of the screen.</strong> The right third belongs to them.</li>
+<li><strong>However you steer, you get your ship's own top speed.</strong> Touch, mouse, keys and a controller are all equal there.</li>
+</ul>
+<p>The special button's ring refills by itself. The ultimate's ring fills with kills. When a ring is closed, the button is ready.</p>
+<h2 id="the-menu">The menu</h2>
+<p>Opening the menu pauses the run.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SOUND</strong></td>
+<td>Everything you can hear, on or off</td>
+</tr>
+<tr>
+<td><strong>EFFECTS</strong></td>
+<td>How loud the sound effects are, 0 to 10. Slide it</td>
+</tr>
+<tr>
+<td><strong>MUSIC</strong></td>
+<td>How loud the music is, 0 to 10. Slide it</td>
+</tr>
+<tr>
+<td><strong>HAPTICS</strong></td>
+<td>Vibration, on or off</td>
+</tr>
+<tr>
+<td><strong>MODE</strong></td>
+<td>Normal, Hard or Nerf. In the middle of a run it counts from the next one</td>
+</tr>
+<tr>
+<td><strong>RESTART RUN</strong></td>
+<td>Starts over. It asks for a second tap, so a slip will not end your run</td>
+</tr>
+<tr>
+<td><strong>QUIT TO TITLE</strong></td>
+<td>Back to the title, also with a second tap</td>
+</tr>
+<tr>
+<td><strong>DONATE</strong></td>
+<td>Only on the title screen. See below</td>
+</tr>
+<tr>
+<td><strong>CLOSE</strong></td>
+<td>Back to the game</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both volumes start at 7. Moving either one also switches the sound back on.</p>
+<p>Android's back gesture does one step at a time: it opens the menu in a run, closes whatever is open, and leaves the game only from the title.</p>
+<p>If you leave the app in the middle of a run, it pauses and waits for a tap. A pause can last as long as you like. The run itself is not saved, so it is gone if the app is closed. Your ships and best scores are safe.</p>
+<p><strong>PILOT</strong> is for connecting a wallet, if you want to. You then fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives every ship its own <a href="ships.html#ranks-and-paint">Genesis paint</a>. That is all it does. The game plays exactly the same without one, and it needs no connection to play.</p>
+<h2 id="is-anything-for-sale">Is anything for sale?</h2>
+<p>No. Every ship, every mode, every perk and every coin is earned by playing.</p>
+<p>Donations are optional. They unlock nothing: no ships, no power, no score. If you would like to give something, DONATE is in the menu on the title screen, never in the middle of a run. You choose the amount, and you approve it in your own wallet.</p>
+<h2 id="tips-for-your-first-runs">Tips for your first runs</h2>
+<ol>
+<li><strong>Start on Normal with the Scout.</strong> It is what you have, and it is a good ship.</li>
+<li><strong>Do not hide in a corner.</strong> Kills are the only thing that beats the drain. A quiet screen is costing you.</li>
+<li><strong>Use the special all the time.</strong> It is free and comes back by itself.</li>
+<li><strong>You take off with half an ultimate on Normal.</strong> Twenty drones, or a few bigger things, fill the rest.</li>
+<li><strong>Look after your gun.</strong> Two SOL coins turn 12 damage a second into 24 on the Scout. One hit takes a level back.</li>
+<li><strong>Read the name on the coin.</strong> <code>SOL</code> is good for you. <code>S0L</code> is not.</li>
+<li><strong>A red line means move.</strong> Something is about to come down it.</li>
+<li><strong>Take a forgiving perk first.</strong> Staking, Seeker Shield and Streak Shield all buy you time.</li>
+<li><strong>Keep your ultimate for the boss</strong> if the level is under control. Use it at once if it is not.</li>
+<li><strong>Beat one boss and you are full again.</strong> If you are limping, just get there.</li>
+</ol>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>

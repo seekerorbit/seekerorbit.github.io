@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enemies · Seeker Orbit guide</title>
+<link rel="canonical" href="https://seekerorbit.github.io/guide/enemies.html">
+<meta name="theme-color" content="#040908">
+<link rel="icon" href="../img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#b4cac8; --green:#14f195; }
+  * { box-sizing:border-box; }
+  html { background:var(--ink); color:var(--soft); font:17px/1.6 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
+  body { margin:0; }
+  .wrap { width:min(880px, 100% - 40px); margin-inline:auto; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:3px; border-radius:4px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; flex-wrap:wrap; gap:14px 28px; align-items:center; padding:18px 0; }
+  header img { display:block; height:18px; width:auto; image-rendering:pixelated; }
+  nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:.93rem; }
+  nav a { text-decoration:none; padding:4px 0; }
+  nav a[aria-current] { color:var(--white); border-bottom:2px solid var(--green); }
+  main { padding:36px 0 56px; }
+  h1, h2, h3, h4 { color:var(--white); line-height:1.25; text-wrap:balance; }
+  h1 { font-size:2.1rem; margin:0 0 18px; }
+  h2 { font-size:1.5rem; margin:52px 0 12px; }
+  h3 { font-size:1.15rem; margin:34px 0 8px; }
+  strong { color:var(--white); }
+  main img { max-width:100%; height:auto; image-rendering:pixelated; border-radius:8px; vertical-align:middle; }
+  .scroll { overflow-x:auto; margin:18px 0; border:1px solid var(--line); border-radius:12px; }
+  table { border-collapse:collapse; width:100%; font-size:.94rem; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:9px 13px; border-top:1px solid var(--line); min-width:84px; }
+  thead th { border-top:0; background:var(--card); color:var(--white); }
+  hr { border:0; border-top:1px solid var(--line); margin:44px 0; }
+  li + li { margin-top:4px; }
+  blockquote { margin:18px 0; padding:2px 18px; border-left:3px solid var(--teal); }
+  footer { border-top:1px solid var(--line); padding:24px 0 48px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="../" aria-label="Seeker Orbit, the website"><img src="../img/wordmark.svg" alt="Seeker Orbit"></a><nav aria-label="Guide"><a href="./">Start</a><a href="how-to-play.html">How to Play</a><a href="ships.html">Ships</a><a href="coins-and-power-ups.html">Coins and Power-ups</a><a href="perks-and-routes.html">Perks and Routes</a><a href="modes.html">Modes</a><a href="levels.html">Levels</a><a href="enemies.html" aria-current=page>Enemies</a><a href="mini-bosses.html">Mini-Bosses</a><a href="bosses.html">Bosses</a><a href="music-and-sounds.html">Music and Sounds</a></nav></div></header>
+<main class="wrap">
+<h1 id="enemies">Enemies</h1>
+<p>Everything small that flies at you, shoots at you, or sits on a roof and does both. All eight turn up as early as Level 1. Later levels do not bring new faces. They bring tougher, quicker ones.</p>
+<h2 id="how-to-read-the-numbers">How to read the numbers</h2>
+<ul>
+<li><strong>Units</strong> are the game's own measure. On a Seeker held sideways the playing field is about 81 units wide and 34 tall. Your ship flies 29 to 40 units a second, so even the fastest enemy shot here is slower than you.</li>
+<li><strong>Health</strong> is what your shots take away. A Scout with its starting gun does about 12 a second when it is on target.</li>
+<li><strong>Score</strong> is the base value. Your chain multiplies it. Hard and Nerf pay 1.5 times these numbers.</li>
+<li><strong>Activity</strong> is your life bar, and every kill puts a little back. On Hard and Nerf, once you hold more than 70 activity, a kill pays only 40% of it.</li>
+<li><strong>Nerf mode</strong> uses Hard's numbers for everything on this page. See <a href="modes.html">Modes</a>.</li>
+</ul>
+<h2 id="the-line-up">The line-up</h2>
+<p>Health is for Level 1. Every level after that adds 32% of the starting health.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Enemy</th>
+<th>Looks like</th>
+<th>Health (Normal / Hard)</th>
+<th>Speed</th>
+<th>Score</th>
+<th>Activity</th>
+<th>Drops on Normal</th>
+<th>First met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#drone">Drone</a></td>
+<td>Red shell, one big yellow eye</td>
+<td>1 / 2</td>
+<td>11</td>
+<td>100</td>
+<td>+0.8</td>
+<td>–</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#dart">Dart</a></td>
+<td>Orange arrow with a hot tail</td>
+<td>2 / 3</td>
+<td>9 across, then up to 26</td>
+<td>150</td>
+<td>+1</td>
+<td>–</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#sniper-bot">Sniper bot</a></td>
+<td>White hull, very long rifle, red scope</td>
+<td>2 / 3</td>
+<td>7, then up to 28</td>
+<td>200</td>
+<td>+1</td>
+<td>–</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#gunship">Gunship</a></td>
+<td>Plum body with red jaws</td>
+<td>30 / 38</td>
+<td>8</td>
+<td>800</td>
+<td>+4</td>
+<td>SOL, every second one</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#turret">Turret</a></td>
+<td>Violet dome, one fat barrel</td>
+<td>8 / 10</td>
+<td>Fixed to the station</td>
+<td>300</td>
+<td>+1.5</td>
+<td>–</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#airdrop">Airdrop</a></td>
+<td>Steel pod, gold bands, mint window</td>
+<td>12 / 15</td>
+<td>Fixed to the station</td>
+<td>500</td>
+<td>+3</td>
+<td>SKR, every time</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#rock">Rock</a></td>
+<td>Brown tumbling boulder</td>
+<td>5 to 9 in every mode</td>
+<td>10</td>
+<td>50</td>
+<td>+0.4</td>
+<td>SKR, 1 in 10</td>
+<td>Level 1</td>
+</tr>
+<tr>
+<td><a href="#clone">Clone</a></td>
+<td>A perfect copy of the first boss</td>
+<td>25 / 32</td>
+<td>Circles its boss</td>
+<td>400</td>
+<td>+0.5</td>
+<td>–</td>
+<td>Level 1 boss</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>More ways to get a coin on Normal:</strong> every 18th kill drops an SKR, and the last enemy of every fourth wave carries one. <strong>On Hard and Nerf</strong> only the Airdrop drops anything, and there is just one a level.</p>
+<p>Some <a href="perks-and-routes.html">routes</a> change this in every mode. AIRDROP SEASON makes one kill in ten spill a random coin. On WHALE WATERS every gunship drops a SOL until your gun is at level 4. After that it is an SKR, though on Normal every second gunship still brings a SOL.</p>
+<h3 id="health-level-by-level">Health, level by level</h3>
+<p>The first number is Normal, the second is Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Enemy</th>
+<th>Level 1</th>
+<th>Level 2</th>
+<th>Level 3</th>
+<th>Level 4</th>
+<th>Level 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drone</td>
+<td>1 / 2</td>
+<td>2 / 2</td>
+<td>2 / 3</td>
+<td>2 / 3</td>
+<td>3 / 3</td>
+</tr>
+<tr>
+<td>Dart</td>
+<td>2 / 3</td>
+<td>3 / 4</td>
+<td>4 / 5</td>
+<td>4 / 5</td>
+<td>5 / 6</td>
+</tr>
+<tr>
+<td>Sniper bot</td>
+<td>2 / 3</td>
+<td>3 / 4</td>
+<td>4 / 5</td>
+<td>4 / 5</td>
+<td>5 / 6</td>
+</tr>
+<tr>
+<td>Gunship</td>
+<td>30 / 38</td>
+<td>40 / 50</td>
+<td>50 / 62</td>
+<td>59 / 74</td>
+<td>69 / 86</td>
+</tr>
+<tr>
+<td>Turret</td>
+<td>8 / 10</td>
+<td>11 / 14</td>
+<td>14 / 17</td>
+<td>16 / 20</td>
+<td>19 / 23</td>
+</tr>
+<tr>
+<td>Airdrop</td>
+<td>12 / 15</td>
+<td>16 / 20</td>
+<td>20 / 25</td>
+<td>24 / 30</td>
+<td>28 / 35</td>
+</tr>
+<tr>
+<td>Rock</td>
+<td>5 to 9</td>
+<td>5 to 9</td>
+<td>5 to 9</td>
+<td>5 to 9</td>
+<td>5 to 9</td>
+</tr>
+<tr>
+<td>Clone</td>
+<td>25 / 32</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>Drones and gunships also fly 10% of their Level 1 speed faster with each level. Rocks do not. For Season 2 and later, see <a href="levels.html#after-level-5">Levels</a>.</p>
+<h3 id="shots-level-by-level">Shots, level by level</h3>
+<p>Seconds between volleys, Normal / Hard.</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Enemy</th>
+<th>Shots</th>
+<th>Shot speed (Normal / Hard)</th>
+<th>Level 1</th>
+<th>Level 2</th>
+<th>Level 3</th>
+<th>Level 4</th>
+<th>Level 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drone</td>
+<td>1, aimed, not every time</td>
+<td>12 / 13.2</td>
+<td>3.2 / 2.8</td>
+<td>2.9 / 2.5</td>
+<td>2.6 / 2.2</td>
+<td>2.4 / 2.0</td>
+<td>2.2 / 1.9</td>
+</tr>
+<tr>
+<td>Gunship</td>
+<td>3, aimed fan</td>
+<td>11 / 12.1</td>
+<td>2.4 / 2.1</td>
+<td>2.1 / 1.9</td>
+<td>1.9 / 1.7</td>
+<td>1.8 / 1.5</td>
+<td>1.6 / 1.4</td>
+</tr>
+<tr>
+<td>Turret</td>
+<td>1, aimed</td>
+<td>8 / 8.8</td>
+<td>3.8 / 3.3</td>
+<td>3.4 / 3.0</td>
+<td>3.1 / 2.7</td>
+<td>2.8 / 2.4</td>
+<td>2.6 / 2.2</td>
+</tr>
+<tr>
+<td>Clone</td>
+<td>3, aimed fan</td>
+<td>10 / 11</td>
+<td>2.4 / 2.1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>"Aimed" means at where you are when the shot leaves. Nothing curves after you. Darts, sniper bots, rocks and airdrops never shoot at all.</p>
+<p>There is a limit on enemy shots on screen: 36 on Normal, 52 on Hard. When it is reached, new ones simply do not appear.</p>
+<h3 id="bumping-into-things">Bumping into things</h3>
+<p>Touching a flying enemy costs you the same as being shot. It also knocks 5 health off the enemy, which finishes most of the small ones. Turrets and airdrops sit on the roofs below you, so you can fly right over them.</p>
+<hr />
+<h2 id="drone">Drone</h2>
+<p><img loading="lazy" alt="Drone" src="img/enemy-drone.png" /></p>
+<p>The spam bot of the family. On its own it is nothing. It is never on its own.</p>
+<p><strong>How it flies.</strong> Straight across from the right at 11 units a second, bobbing 4 units up and down about every four seconds. It comes in three shapes:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Shape</th>
+<th>Normal</th>
+<th>Hard</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Line</td>
+<td>5</td>
+<td>7</td>
+<td>One behind the other in one lane, bobbing together</td>
+</tr>
+<tr>
+<td>V</td>
+<td>5</td>
+<td>7</td>
+<td>Spread out like geese, flying dead straight</td>
+</tr>
+<tr>
+<td>Weave</td>
+<td>7</td>
+<td>9</td>
+<td>A long snake that swings across half the height of the field</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How it fires.</strong> One aimed shot at speed 12. Each time a drone gets the chance, it only takes it 35% of the time on Normal and 55% on Hard, so plenty of them cross the screen without firing. No warning.</p>
+<p><strong>How to beat it.</strong> Line up with a line or a V and hold still: they fly into your guns one by one. Meet a weave in the middle, where every drone has to pass. This is also the easiest way to build your chain.</p>
+<p>You will see extra drones next to Hard's gunships, called in by the <a href="mini-bosses.html#staking-vault">Staking Vault</a>, and sometimes following the <a href="bosses.html#the-spam-lord">Spam Lord's</a> coin dump.</p>
+<h2 id="dart">Dart</h2>
+<p><img loading="lazy" alt="Dart" src="img/enemy-dart.png" /></p>
+<p>It jumps the queue. Then it jumps you.</p>
+<p><strong>How it flies.</strong> Darts come in from the top and bottom edges by turns, three at a time on Normal and four on Hard, always in the right half of the screen. Each one crosses toward your lane at 9 units a second. Once it is within 2 units of your height it turns left and speeds up to 26 in about half a second.</p>
+<p><strong>How it fires.</strong> It does not. The dart is the shot.</p>
+<p><strong>Warning.</strong> Its nose. A dart always points where it is going, so when the nose swings toward you, it is coming.</p>
+<p><strong>How to beat it.</strong> Shoot it while it is still crossing. If it has turned, move up or down a little: it does not steer once it is running. Moving a lot while darts cross makes them turn in different lanes, which is much easier than three in a row.</p>
+<h2 id="sniper-bot">Sniper bot</h2>
+<p><img loading="lazy" alt="Sniper bot" src="img/enemy-sniper.png" /></p>
+<p>The game tells you about this one before you meet it: "RED LINE = SNIPER LOCK · MOVE!"</p>
+<p><strong>How it flies.</strong> Three acts, always the same length:</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 to 0.8 s</td>
+<td>It slides in from the right and follows your height, at up to 9 units a second</td>
+</tr>
+<tr>
+<td>0.8 to 1.4 s</td>
+<td>It locks. It stops following, flashes, and a red line shows its lane</td>
+</tr>
+<tr>
+<td>From 1.4 s</td>
+<td>It dashes down that line, up to 28 units a second, and out the other side</td>
+</tr>
+</tbody>
+</table></div>
+<p>They come three at a time on Normal, four on Hard. All of them lock at the same moment. The ones further back arrive a little later.</p>
+<p><strong>How it fires.</strong> It does not. The rifle is for show.</p>
+<p><strong>How to beat it.</strong> Wait for the red lines, then step out of them. The bot cannot change lane after the lock. If you fly near the left of the screen, the first one arrives about three seconds after its line appears. Two health is not much, so shoot it on the way in.</p>
+<p><strong>Where.</strong> In the waves of Levels 1 and 5. The <a href="mini-bosses.html#swap-router">Swap Router</a> launches them in pairs, and so does the <a href="mini-bosses.html#season-gauntlet">Season Gauntlet</a>.</p>
+<h2 id="gunship">Gunship</h2>
+<p><img loading="lazy" alt="Gunship" src="img/enemy-gunship.png" /></p>
+<p>A flying set of jaws. The only ordinary enemy that stops to argue.</p>
+<p><strong>How it flies.</strong> It enters at 8 units a second and parks about three quarters of the way across, drifting 3 units up and down. After 11 seconds it gives up and leaves to the left at 10 units a second, right through the middle of your day.</p>
+<p><strong>How it fires.</strong> A fan of three at speed 11: one straight at you, one 14 degrees to each side. Every 2.4 seconds on Level 1.</p>
+<p><strong>Warning.</strong> Its jaws open and glow for about 0.7 seconds, then snap shut on the shot. On Level 5 that is closer to half a second.</p>
+<p><strong>How to beat it.</strong> Sit in front of it and pour it on, step aside when the jaws open, step back. The side shots spread as they travel, so from the far left there is plenty of room between them. Kill it before the 11 seconds are up: on Normal, every second gunship drops a SOL. On Hard it brings two drones along.</p>
+<h2 id="turret">Turret</h2>
+<p><img loading="lazy" alt="Turret" src="img/enemy-turret.png" /></p>
+<p>A cannon bolted to somebody's roof. It cannot chase you, and it does not need to.</p>
+<p><strong>How it moves.</strong> It does not. It scrolls past with the station, and its barrel follows you all the way.</p>
+<p><strong>How it fires.</strong> One slow aimed shot at speed 8, every 3.8 seconds on Level 1. The gun kicks back when it goes off.</p>
+<p><strong>Warning.</strong> The muzzle glows red for the last half second or so before a shot.</p>
+<p><strong>How to beat it.</strong> They come in pairs, on Normal with an <a href="#airdrop">airdrop</a> between them. Shoot the first one as soon as it scrolls in, before it gets settled. The shot is the slowest in the game, so keep an eye out for old ones still crossing. On the AIRDROP SEASON route turrets have 1.6 times the health and fire 30% more often.</p>
+<h2 id="airdrop">Airdrop</h2>
+<p><img loading="lazy" alt="Airdrop" src="img/enemy-vault.png" /></p>
+<p>The one thing out here that is worth shooting for its own sake. The game even puts a label on it: <strong>AIRDROP</strong>.</p>
+<p><strong>When it comes.</strong> On Normal, between the two turrets of every Rooftops wave. On Hard and Nerf there is <strong>one a level, right after the mini-boss</strong>, as your perk cards close.</p>
+<p><strong>How it moves.</strong> It scrolls past on the roofs.</p>
+<p><strong>How it fires.</strong> It does not.</p>
+<p><strong>How to beat it.</strong> Just open it. It takes 12 health on Level 1 and pays +3 activity, almost as much as a gunship. It also spills an SKR every time, worth another +4 on Normal and +3 on Hard and Nerf. It is never empty.</p>
+<p>Not to be confused with the AIRDROP perk, which floats free coins in by itself. See <a href="perks-and-routes.html">Perks and routes</a>.</p>
+<h2 id="rock">Rock</h2>
+<p><img loading="lazy" alt="Rock" src="img/enemy-rock.png" /></p>
+<p>It has no opinion about you. It is just in the way.</p>
+<p><strong>How it moves.</strong> Three at a time, tumbling left at the speed of the station, 10 units a second, with a slight sideways drift. On Level 2 a rock takes whatever speed the station has when it appears: from 5.5 on a quiet day to 14.5 on an active one.</p>
+<p><strong>How it fires.</strong> It does not.</p>
+<p><strong>How to beat it.</strong> Bigger rocks take more hits, from 5 to 9 health. That never changes with the level or the mode, so by Level 5 a rock is easier to break than an airdrop. One in ten drops an SKR on Normal. If you are busy, go around.</p>
+<h2 id="clone">Clone</h2>
+<p><img loading="lazy" alt="Clone" src="img/enemy-decoy.png" /></p>
+<p>You only meet clones in the fight with <a href="bosses.html#the-sybil-swarm">The Sybil Swarm</a>. When the boss is down to two thirds of its health, and again at one third, it splits off two copies of itself. They are the same size, the same colours, and just as sure they are the original.</p>
+<p><strong>How it moves.</strong> It circles the real boss, 6 units to the sides and 9 up and down, once every seven seconds.</p>
+<p><strong>How it fires.</strong> A fan of three at speed 10, one aimed at you and one 11 degrees to each side, every 2.4 seconds on Level 1. No warning.</p>
+<p><strong>How to tell which one is real.</strong> Clones go round. The real one is what they go round. Once the boss is below half health there is a second clue: its ring of pods spins more than twice as fast as a clone's, and its core pulses faster.</p>
+<p><strong>How to beat it.</strong> You do not have to. When the boss falls, every clone goes with it. But a clone takes your shots when it passes in front, so thin them out if the screen gets crowded. In later seasons they grow tougher like everything else.</p>
+</main>
+<footer><div class="wrap"><a href="../">Seeker Orbit</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></div></footer>
+</body>
+</html>
