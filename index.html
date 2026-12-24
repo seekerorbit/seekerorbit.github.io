@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://seekerorbit.github.io/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seeker Orbit: a pixel-art space shooter for the Solana Seeker</title>
+<meta name="description" content="A free pixel-art space shooter for the Solana Seeker. Your activity is your life bar. Five ships, five levels, no ads, nothing for sale.">
+<meta name="theme-color" content="#040908">
+<meta property="og:title" content="Seeker Orbit">
+<meta property="og:description" content="Your activity is your life bar. Keep it alive.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://seekerorbit.github.io/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --ink:#040908; --card:#0b1414; --line:#1d3a38; --white:#f3fdfb; --mint:#8fe0d2; --teal:#2fb3a6; --soft:#a3bbb9; --green:#14f195; }
+  * { box-sizing:border-box; margin:0; }
+  html { background:var(--ink); color:var(--white); font:17px/1.55 ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust:100%; }
+  img { display:block; max-width:100%; height:auto; image-rendering:pixelated; }
+  a { color:var(--mint); text-underline-offset:3px; }
+  a:hover { color:var(--white); }
+  a:focus-visible { outline:2px solid var(--green); outline-offset:4px; border-radius:4px; }
+  .wrap { width:min(1080px, 100% - 40px); margin-inline:auto; }
+  h1 img { width:min(560px, 100%); }
+  h2 { font-size:1.6rem; line-height:1.2; letter-spacing:-.01em; margin-bottom:10px; text-wrap:balance; }
+  p { max-width:62ch; color:var(--soft); text-wrap:pretty; }
+
+  .hero { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; padding:72px 0 64px; }
+  .hero p.lead { color:var(--white); font-size:1.35rem; line-height:1.4; margin:28px 0 10px; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; margin-top:28px; }
+  .soon { color:var(--green); font-weight:600; }
+  .pad { position:relative; display:grid; place-items:center; min-height:300px; }
+  .pad img { position:relative; width:min(330px, 74%); animation:hover 5s ease-in-out infinite; }
+  .ring { position:absolute; left:50%; top:62%; width:96%; aspect-ratio:3.6; border:2px dotted var(--teal); border-radius:50%; transform:translate(-50%,-50%); opacity:.75; }
+  .ring.in { width:62%; opacity:.4; }
+  @keyframes hover { 50% { transform:translateY(-10px); } }
+  @media (prefers-reduced-motion:reduce) { .pad img { animation:none; } }
+
+  .shot { border:1px solid var(--line); border-radius:14px; width:100%; }
+  section { padding:56px 0; }
+  .ships { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin-top:26px; padding:0; list-style:none; }
+  .ships li { background:var(--card); border-radius:14px; padding:20px 16px 18px; }
+  .ships img { height:76px; width:auto; margin:0 auto 16px; }
+  .ships b, .levels b { display:block; }
+  .ships span, .levels span { color:var(--soft); font-size:.92rem; line-height:1.4; display:block; }
+
+  .levels { margin-top:26px; padding:0; list-style:none; display:grid; gap:12px; }
+  .levels li { display:grid; grid-template-columns:240px 1fr 92px; gap:24px; align-items:center; background:var(--card); border-radius:14px; overflow:hidden; }
+  .levels .view { width:240px; height:108px; object-fit:cover; }
+  .levels .boss { width:92px; height:108px; object-fit:cover; }
+
+  .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+  .split p + p { margin-top:12px; }
+  footer { border-top:1px solid var(--line); margin-top:32px; padding:28px 0 56px; font-size:.92rem; }
+  footer p + p { margin-top:8px; }
+
+  @media (max-width:820px) {
+    .hero { grid-template-columns:1fr; gap:20px; padding:44px 0 40px; }
+    .pad { min-height:230px; }
+    .ships { grid-template-columns:1fr 1fr; }
+    .ships li:first-child { grid-column:1 / -1; }
+    .split { grid-template-columns:1fr; gap:24px; }
+    section { padding:40px 0; }
+  }
+  @media (max-width:560px) {
+    .levels li { grid-template-columns:1fr 84px; gap:0 16px; }
+    .levels .view { grid-column:1 / -1; width:100%; height:auto; }
+    .levels .text { padding:14px 0 14px 16px; }
+    .levels .boss { width:84px; height:84px; }
+  }
+</style>
+</head>
+<body>
+<header class="wrap hero">
+  <div>
+    <h1><img src="img/wordmark.svg" width="560" height="60" alt="Seeker Orbit"></h1>
+    <p class="lead">Your activity is your life bar. Keep it alive.</p>
+    <p>A free pixel-art space shooter for the Solana Seeker. One run is one season: five planets, five bosses, and a snapshot waiting at the top.</p>
+    <div class="actions">
+      <span class="soon">Coming to the Solana dApp Store</span>
+      <a href="https://github.com/darr876/seeker-orbit#readme">Read the guide</a>
+    </div>
+  </div>
+  <div class="pad"><i class="ring"></i><i class="ring in"></i><img src="img/ship-scout.png" width="185" height="113" alt="The Scout, a small white ship with orange wing tips"></div>
+</header>
+
+<main class="wrap">
+  <img class="shot" src="img/level-1.png" width="890" height="400" alt="The Scout flying over a station city on Level 1, firing at a line of drones">
+
+  <section>
+    <h2>Five ships, all earned by flying</h2>
+    <p>You start with the Scout. Beat Level 5 and the next ship opens. The last one asks for a win on Hard.</p>
+    <ul class="ships">
+      <li><img src="img/ship-scout.png" alt=""><b>Scout</b><span>The all-rounder, with a dodge that is nearly always ready</span></li>
+      <li><img src="img/ship-prospector.png" alt=""><b>Prospector</b><span>Fast and thin, with a lance that goes through things</span></li>
+      <li><img src="img/ship-vanguard.png" alt=""><b>Vanguard</b><span>A flying wall. Slow, wide and hard to hurt</span></li>
+      <li><img src="img/ship-luminary.png" alt=""><b>Luminary</b><span>Twin cannons and two loyal wingmen</span></li>
+      <li><img src="img/ship-sovereign.png" alt=""><b>Sovereign</b><span>Takes what they throw at it, and throws it back</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>One run is one season</h2>
+    <p>Every level has its own planet, song, mini-boss and boss.</p>
+    <ol class="levels">
+      <li><img class="view" src="img/level-1.png" alt=""><div class="text"><b>First Steps</b><span>The Sybil Swarm guards the way out</span></div><img class="boss" src="img/boss-1.png" alt="The Sybil Swarm"></li>
+      <li><img class="view" src="img/level-2.png" alt=""><div class="text"><b>Daily Use</b><span>The Spam Lord fills the screen with pop-ups</span></div><img class="boss" src="img/boss-2.png" alt="The Spam Lord"></li>
+      <li><img class="view" src="img/level-3.png" alt=""><div class="text"><b>Protocol Hopping</b><span>The Empty Day is waiting for you to stop</span></div><img class="boss" src="img/boss-3.png" alt="The Empty Day"></li>
+      <li><img class="view" src="img/level-4.png" alt=""><div class="text"><b>Consistent</b><span>Ride the wave, then meet The Nerf</span></div><img class="boss" src="img/boss-4.png" alt="The Nerf"></li>
+      <li><img class="view" src="img/level-5.png" alt=""><div class="text"><b>Season Snapshot</b><span>Eight quest rings, one chance at each, and the Snapshot Gatekeeper</span></div><img class="boss" src="img/boss-5.png" alt="The Snapshot Gatekeeper"></li>
+    </ol>
+  </section>
+
+  <section class="split">
+    <div>
+      <h2>Play to win, never pay to win</h2>
+      <p>No ads and nothing for sale. The whole game plays without a connection.</p>
+      <p>Connecting a wallet is optional and lets you fly under your .skr name. Donations are optional too, and they unlock nothing.</p>
+      <p>Once it is out, get Seeker Orbit from the Solana dApp Store only. A copy from anywhere else may have been changed.</p>
+    </div>
+    <img class="shot" src="img/genesis-boost.png" width="890" height="400" alt="The full Genesis attack hitting the last boss">
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><a href="privacy/">Privacy policy</a> &nbsp; <a href="terms/">Terms of use</a></p>
+  <p>Seeker Orbit is an independent game. It is not made or endorsed by Solana Mobile. The bosses are obstacles, never people or projects.</p>
+  <p>© 2026 Seeker Orbit. All rights reserved.</p>
+</footer>
+</body>
+</html>
