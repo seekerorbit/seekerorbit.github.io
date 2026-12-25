@@ -54,6 +54,9 @@
 
   .split { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
   .split p + p { margin-top:12px; }
+  .hero p.how { margin-bottom:12px; }
+  .glance { margin-top:18px; padding:0; list-style:none; display:grid; gap:10px; max-width:70ch; color:var(--soft); }
+  .glance b { color:var(--white); }
   footer { border-top:1px solid var(--line); margin-top:32px; padding:28px 0 56px; font-size:.92rem; }
   footer p + p { margin-top:8px; }
 
@@ -78,6 +81,7 @@
   <div>
     <h1><img src="img/wordmark.svg" width="560" height="60" alt="Seeker Orbit"></h1>
     <p class="lead">Your activity is your life bar. Keep it alive.</p>
+    <p class="how">Your ACTIVITY is your life bar and your clock. It starts at 60 (70 on Hard and Nerf) and drains by 1 every second. Destroying things refills it, a hit costs extra, and at zero the run is over. A level takes two to three minutes, and a whole season (five levels, five bosses) takes about 14.</p>
     <p>A free pixel-art space shooter for the Solana Seeker. One run is one season: five planets, five bosses, and a snapshot waiting at the top.</p>
     <div class="actions">
       <span class="soon">Coming to the Solana dApp Store</span>
@@ -92,7 +96,7 @@
 
   <section>
     <h2>Five ships, all earned by flying</h2>
-    <p>You start with the Scout. Beat Level 5 and the next ship opens. The last one asks for a win on Hard.</p>
+    <p>You start with the Scout. Beat the Level 5 boss and the next ship opens. Keep flying into the next season and the one after that opens too. The last ship asks for a win on Hard. A perfect pilot could open all five in about an hour. Most of us will need a good deal longer.</p>
     <ul class="ships">
       <li><img src="img/ship-scout.png" alt=""><b>Scout</b><span>The all-rounder, with a dodge that is nearly always ready</span></li>
       <li><img src="img/ship-prospector.png" alt=""><b>Prospector</b><span>Fast and thin, with a lance that goes through things</span></li>
@@ -118,10 +122,22 @@
     <div>
       <h2>Play to win, never pay to win</h2>
       <p>No ads and nothing for sale. The whole game plays without a connection.</p>
-      <p>Connecting a wallet is optional and lets you fly under your .skr name. Tips are optional too, and they unlock nothing.</p>
+      <p>Connecting a wallet is optional. It lets you fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives every ship its own Genesis paint. That is all it does: the game plays exactly the same without one, and it needs no connection to play. Tips are optional too, and they unlock nothing.</p>
       <p>Once it is out, get Seeker Orbit from the Solana dApp Store only. A copy from anywhere else may have been changed.</p>
     </div>
     <img class="shot" src="img/genesis-boost.png" width="890" height="400" alt="The full Genesis attack hitting the last boss">
+  </section>
+
+  <section>
+    <h2>At a glance</h2>
+    <ul class="glance">
+      <li><b>Controls:</b> drag anywhere to fly. Your ship fires by itself. Two buttons: special and ultimate.</li>
+      <li><b>A run:</b> about 14 minutes for a season of five levels. Beat the last boss and the next season starts, tougher. You fly until your activity runs out.</li>
+      <li><b>Ships:</b> five, all earned by flying. Nothing is for sale.</li>
+      <li><b>Connection:</b> none needed to play. A wallet is optional, for your .skr name and the Genesis paint.</li>
+      <li><b>Made for:</b> the Solana Seeker.</li>
+      <li><b>Support:</b> <a href="mailto:gameskr@proton.me">gameskr@proton.me</a></li>
+    </ul>
   </section>
 </main>
 
