@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.seekerorbit.app",
+      "sha256_cert_fingerprints": ["63:F9:27:7C:97:EA:50:DB:50:BD:17:30:42:C5:6E:C7:18:5A:60:65:E1:C9:E2:09:3D:2D:94:36:D5:45:00:EE"]
+    }
+  }
+]
